@@ -13,6 +13,22 @@ public sealed class RegistroConteo
     public List<FilaPaquete> Paquetes { get; set; } = [];
     [ValidateNever]
     public Producto Producto { get; set; } = null!;
+
+    public IEnumerable<(string Campo, string Mensaje)> ValidarPaquetes()
+    {
+        for (var indice = 0; indice < Paquetes.Count; indice++)
+        {
+            var paquete = Paquetes[indice];
+            if (paquete.Cantidad.HasValue && !paquete.UnidadesPorPaquete.HasValue)
+            {
+                yield return ($"Paquetes[{indice}].UnidadesPorPaquete", "Ingresá las unidades por paquete.");
+            }
+            else if (!paquete.Cantidad.HasValue && paquete.UnidadesPorPaquete.HasValue)
+            {
+                yield return ($"Paquetes[{indice}].Cantidad", "Ingresá la cantidad de paquetes.");
+            }
+        }
+    }
 }
 
 public sealed class FilaPaquete
