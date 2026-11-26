@@ -212,6 +212,33 @@ public sealed class FlujoConteoTests
         Assert.Equal(HttpStatusCode.NotFound, desconocido.StatusCode);
     }
 
+    [Theory]
+    [InlineData("0", "", "Ingresá al menos un paquete.", "Ingresá las unidades por paquete.")]
+    [InlineData("-1", "", "Ingresá al menos un paquete.", "Ingresá las unidades por paquete.")]
+    [InlineData("", "0", "Ingresá al menos una unidad por paquete.", "Ingresá la cantidad de paquetes.")]
+    public async Task InformaCantidadInvalidaYCampoFaltanteEnElMismoPaquete(
+        string cantidad, string unidadesPorPaquete, string errorCantidad, string errorCampoFaltante)
+    {
+        using var app = new AplicacionPruebas();
+        using var cliente = app.CrearCliente();
+        var producto = await RegistrarProducto(cliente, "Marca A");
+
+        using var respuesta = await EnviarFormulario(cliente, RutaConteo(producto),
+            new Dictionary<string, string>
+            {
+                ["Paquetes[0].Cantidad"] = cantidad,
+                ["Paquetes[0].UnidadesPorPaquete"] = unidadesPorPaquete
+            });
+
+        Assert.Equal(HttpStatusCode.OK, respuesta.StatusCode);
+        var pagina = WebUtility.HtmlDecode(await respuesta.Content.ReadAsStringAsync());
+        Assert.Contains(errorCantidad, pagina);
+        Assert.Contains(errorCampoFaltante, pagina);
+        await using var scope = app.Services.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<InventarioDbContext>();
+        Assert.Empty(await db.Conteos.ToListAsync());
+    }
+
     private static async Task<Uri> RegistrarProducto(HttpClient cliente, string marca)
     {
         using var respuesta = await EnviarFormulario(cliente, new Uri("/Productos/Nuevo", UriKind.Relative),
