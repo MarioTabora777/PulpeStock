@@ -37,6 +37,10 @@ Las pruebas unitarias cubren el cálculo de cantidades. Las pruebas de integraci
 - `tests/PulpeStock.Tests` contiene las pruebas unitarias y de integración.
 - `.github/workflows/ci.yml` define la compilación y las pruebas en GitHub Actions.
 
+## Flujo de contribución
+
+Cada avance se desarrolla en una rama creada desde `origin/main` actualizado y se integra mediante un pull request. La [guía de contribución](CONTRIBUTING.md) describe los nombres de ramas y commits, las comprobaciones y las opciones de integración. Al abrir un PR se carga una plantilla para documentar el problema, los cambios y los resultados de validación.
+
 ## Mínimos y reposición
 
 Desde la ficha de un producto, abrí **Configurar mínimo** e ingresá la cantidad de unidades que indica que hace falta reponer. Dejá el campo vacío para desactivar el aviso.
