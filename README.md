@@ -70,3 +70,7 @@ Desde la ficha de cada producto, **Editar producto** permite corregir nombre, ma
 Para volver a registrar conteos de un producto inactivo, abrí su ficha y elegí **Reactivar producto**. La reactivación recupera el mismo producto con su mínimo e historial. Los reportes de inventario e historial permiten seguir consultando los productos inactivos.
 
 La migración de este avance deja activos los productos existentes y conserva sus datos.
+
+## Arquitectura y decisiones
+
+El [documento de arquitectura](docs/arquitectura.md) presenta las vistas C4 de contexto, contenedores y componentes en Mermaid, con referencias al código. Las decisiones se documentan en [ADR-001: usar SQLite con Entity Framework Core](docs/adr/ADR-001-persistencia.md) y [ADR-002: registrar conteos físicos periódicos](docs/adr/ADR-002-conteos-periodicos.md), incluyendo su contexto y consecuencias.
