@@ -1,5 +1,4 @@
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.ModelBinding;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 using PulpeStock.Web.Datos;
@@ -26,13 +25,9 @@ public sealed class ProductosController(InventarioDbContext db, TimeProvider rel
         }
 
         listado.Productos = await consulta
-            .OrderBy(p => p.Nombre).ThenBy(p => p.Marca).ThenBy(p => p.Presentacion)
-            .Select(p => new FilaProducto(
-                p.Id, p.Nombre, p.Marca, p.Presentacion,
-                p.Conteos.OrderByDescending(c => c.FechaUtc).ThenByDescending(c => c.Id)
-                    .Select(c => (int?)c.TotalUnidades).FirstOrDefault(),
-                p.Conteos.OrderByDescending(c => c.FechaUtc).ThenByDescending(c => c.Id)
-                    .Select(c => (DateTime?)c.FechaUtc).FirstOrDefault(), p.Activo))
+            .OrderBy(producto => producto.Nombre).ThenBy(producto => producto.Marca)
+            .ThenBy(producto => producto.Presentacion)
+            .ConUltimoConteo()
             .ToListAsync(cancellationToken);
 
         return View(listado);
@@ -52,13 +47,8 @@ public sealed class ProductosController(InventarioDbContext db, TimeProvider rel
         var producto = new Producto(entrada.Nombre, entrada.Marca, entrada.Presentacion, entrada.CodigoBarras);
         db.Productos.Add(producto);
 
-        try
+        if (!await GuardarProducto(cancellationToken))
         {
-            await db.SaveChangesAsync(cancellationToken);
-        }
-        catch (DbUpdateException error) when (error.InnerException is SqliteException { SqliteExtendedErrorCode: 2067 })
-        {
-            ModelState.AddModelError(nameof(DatosProducto.CodigoBarras), "Ese código de barras ya está registrado.");
             return View(entrada);
         }
 
@@ -98,13 +88,8 @@ public sealed class ProductosController(InventarioDbContext db, TimeProvider rel
         }
 
         producto.ActualizarDatos(entrada.Nombre, entrada.Marca, entrada.Presentacion, entrada.CodigoBarras);
-        try
+        if (!await GuardarProducto(cancellationToken))
         {
-            await db.SaveChangesAsync(cancellationToken);
-        }
-        catch (DbUpdateException error) when (error.InnerException is SqliteException { SqliteExtendedErrorCode: 2067 })
-        {
-            ModelState.AddModelError(nameof(DatosProducto.CodigoBarras), "Ese código de barras ya está registrado.");
             return View(entrada);
         }
 
@@ -127,8 +112,8 @@ public sealed class ProductosController(InventarioDbContext db, TimeProvider rel
             return NotFound();
         }
 
-        var conteos = await db.Conteos.AsNoTracking().Where(c => c.ProductoId == id)
-            .OrderByDescending(c => c.FechaUtc).ThenByDescending(c => c.Id)
+        var conteos = await db.Conteos.AsNoTracking().Where(conteo => conteo.ProductoId == id)
+            .OrderByDescending(conteo => conteo.FechaUtc).ThenByDescending(conteo => conteo.Id)
             .ToListAsync(cancellationToken);
 
         return View(new DetalleProducto(producto, conteos));
@@ -169,15 +154,18 @@ public sealed class ProductosController(InventarioDbContext db, TimeProvider rel
         }
 
         entrada.Producto = producto;
-        ValidarPaquetes(entrada.Paquetes, ModelState);
+        foreach (var error in entrada.ValidarPaquetes())
+        {
+            ModelState.TryAddModelError(error.Campo, error.Mensaje);
+        }
         if (!ModelState.IsValid)
         {
             return View(entrada);
         }
 
         var paquetes = entrada.Paquetes
-            .Where(p => p.Cantidad.HasValue && p.UnidadesPorPaquete.HasValue)
-            .Select(p => new PaqueteContado(p.Cantidad!.Value, p.UnidadesPorPaquete!.Value))
+            .Where(paquete => paquete.Cantidad.HasValue && paquete.UnidadesPorPaquete.HasValue)
+            .Select(paquete => new PaqueteContado(paquete.Cantidad!.Value, paquete.UnidadesPorPaquete!.Value))
             .ToArray();
 
         if (!entrada.UnidadesSueltas.HasValue && paquetes.Length == 0)
@@ -226,22 +214,19 @@ public sealed class ProductosController(InventarioDbContext db, TimeProvider rel
     }
 
     private Task<Producto?> BuscarProducto(int id, CancellationToken cancellationToken) =>
-        db.Productos.AsNoTracking().SingleOrDefaultAsync(p => p.Id == id, cancellationToken);
+        db.Productos.AsNoTracking().SingleOrDefaultAsync(producto => producto.Id == id, cancellationToken);
 
-    private static void ValidarPaquetes(IReadOnlyList<FilaPaquete> paquetes, ModelStateDictionary estado)
+    private async Task<bool> GuardarProducto(CancellationToken cancellationToken)
     {
-        for (var i = 0; i < paquetes.Count; i++)
+        try
         {
-            var paquete = paquetes[i];
-
-            if (paquete.Cantidad.HasValue && !paquete.UnidadesPorPaquete.HasValue)
-            {
-                estado.TryAddModelError($"Paquetes[{i}].UnidadesPorPaquete", "Ingresá las unidades por paquete.");
-            }
-            else if (!paquete.Cantidad.HasValue && paquete.UnidadesPorPaquete.HasValue)
-            {
-                estado.TryAddModelError($"Paquetes[{i}].Cantidad", "Ingresá la cantidad de paquetes.");
-            }
+            await db.SaveChangesAsync(cancellationToken);
+            return true;
+        }
+        catch (DbUpdateException error) when (error.InnerException is SqliteException { SqliteExtendedErrorCode: 2067 })
+        {
+            ModelState.AddModelError(nameof(DatosProducto.CodigoBarras), "Ese código de barras ya está registrado.");
+            return false;
         }
     }
 }

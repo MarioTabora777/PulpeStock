@@ -1,4 +1,3 @@
-using System.Globalization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
@@ -31,25 +30,12 @@ public sealed class ReportesController(InventarioDbContext db) : Controller
         reporte.Productos = await productos
             .OrderBy(producto => producto.Nombre).ThenBy(producto => producto.Marca)
             .ThenBy(producto => producto.Presentacion).ThenBy(producto => producto.Id)
-            .Select(producto => new FilaProducto(
-                producto.Id, producto.Nombre, producto.Marca, producto.Presentacion,
-                producto.Conteos.OrderByDescending(conteo => conteo.FechaUtc).ThenByDescending(conteo => conteo.Id)
-                    .Select(conteo => (int?)conteo.TotalUnidades).FirstOrDefault(),
-                producto.Conteos.OrderByDescending(conteo => conteo.FechaUtc).ThenByDescending(conteo => conteo.Id)
-                    .Select(conteo => (DateTime?)conteo.FechaUtc).FirstOrDefault(), producto.Activo))
+            .ConUltimoConteo()
             .ToListAsync(cancellationToken);
 
         if (descargar)
         {
-            var filas = reporte.Productos.Select(producto => new string?[]
-            {
-                producto.Nombre, producto.Marca, producto.Presentacion,
-                producto.UltimoTotal?.ToString(CultureInfo.InvariantCulture),
-                producto.UltimaFechaUtc.HasValue ? FechaConteo.EnHoraLocal(producto.UltimaFechaUtc.Value) : null,
-                producto.UltimoTotal.HasValue ? "Contado" : "Sin conteo"
-            });
-            return File(ArchivoCsv.Crear(
-                ["Producto", "Marca", "Presentación", "Último conteo", "Fecha del conteo (Honduras)", "Estado"], filas),
+            return File(ReportesCsv.Inventario(reporte.Productos),
                 "text/csv; charset=utf-8", "inventario.csv");
         }
 
@@ -102,13 +88,7 @@ public sealed class ReportesController(InventarioDbContext db) : Controller
 
         if (descargar)
         {
-            var filas = reporte.Conteos.Select(conteo => new string?[]
-            {
-                FechaConteo.EnHoraLocal(conteo.FechaUtc), conteo.Nombre, conteo.Marca, conteo.Presentacion,
-                conteo.TotalUnidades.ToString(CultureInfo.InvariantCulture)
-            });
-            return File(ArchivoCsv.Crear(
-                ["Fecha del conteo (Honduras)", "Producto", "Marca", "Presentación", "Cantidad contada"], filas),
+            return File(ReportesCsv.Historial(reporte.Conteos),
                 "text/csv; charset=utf-8", "historial-conteos.csv");
         }
 
@@ -130,17 +110,7 @@ public sealed class ReportesController(InventarioDbContext db) : Controller
         reporte.Datos = await ConsultaReposicion.Obtener(db, cancellationToken, reporte.ProductoId);
         if (descargar)
         {
-            var filas = reporte.Datos.PorReponer.Concat(reporte.Datos.PendientesDeConteo)
-                .Select(producto => new string?[]
-                {
-                    producto.Nombre, producto.Marca, producto.Presentacion,
-                    producto.UltimoTotal?.ToString(CultureInfo.InvariantCulture),
-                    producto.Minimo.ToString(CultureInfo.InvariantCulture),
-                    producto.UltimaFechaUtc.HasValue ? FechaConteo.EnHoraLocal(producto.UltimaFechaUtc.Value) : null,
-                    producto.UltimoTotal.HasValue ? "Por reponer" : "Pendiente de contar"
-                });
-            return File(ArchivoCsv.Crear(
-                ["Producto", "Marca", "Presentación", "Último conteo", "Mínimo", "Fecha del conteo (Honduras)", "Estado"], filas),
+            return File(ReportesCsv.Reposicion(reporte.Datos),
                 "text/csv; charset=utf-8", "reposicion.csv");
         }
 

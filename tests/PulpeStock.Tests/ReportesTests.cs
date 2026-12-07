@@ -259,6 +259,28 @@ public sealed class ReportesTests
         Assert.Contains("field-validation-error", await respuesta.Content.ReadAsStringAsync());
     }
 
+    [Fact]
+    public async Task CatalogoYReporteEligenElConteoMasRecienteSiLasFechasCoinciden()
+    {
+        using var app = new AplicacionReportes();
+        using var cliente = app.CreateClient();
+        var datos = await Sembrar(app);
+        await using (var scope = app.Services.CreateAsyncScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<InventarioDbContext>();
+            var fecha = new DateTime(2026, 11, 20, 12, 0, 0, DateTimeKind.Utc);
+            db.Conteos.Add(new ConteoInventario(datos.Azucar.Id, 11, [], fecha));
+            await db.SaveChangesAsync();
+            db.Conteos.Add(new ConteoInventario(datos.Azucar.Id, 12, [], fecha));
+            await db.SaveChangesAsync();
+        }
+
+        Assert.Contains("12 unidades", await cliente.GetStringAsync("/Productos"));
+        Assert.Contains("12 unidades", await cliente.GetStringAsync($"/Reportes?ProductoId={datos.Azucar.Id}"));
+        using var respuesta = await cliente.GetAsync($"/Reportes?ProductoId={datos.Azucar.Id}&descargar=true");
+        Assert.Equal("12", (await LeerCsv(respuesta, "inventario.csv"))[1][3]);
+    }
+
     private static async Task<List<string[]>> LeerCsv(HttpResponseMessage respuesta, string nombre)
     {
         Assert.Equal(HttpStatusCode.OK, respuesta.StatusCode);
