@@ -42,6 +42,8 @@ dotnet test PulpeStock.sln
 
 Las pruebas unitarias cubren el cálculo de cantidades. Las pruebas de integración envían los formularios y verifican el historial usando SQLite en memoria. GitHub Actions compila y ejecuta las pruebas en cada pull request y en los cambios que llegan a `main`.
 
+Para generar el [informe de cobertura](coverage/lcov.info), ejecutá `./scripts/medir-cobertura.ps1` desde PowerShell. La [guía de calidad](docs/calidad.md) explica el alcance de la medición y la configuración de SonarQube Cloud en GitHub Actions. El análisis remoto requiere crear el proyecto público y configurar sus variables y secreto.
+
 ## Estructura
 
 - `src/PulpeStock.Web` contiene la aplicación ASP.NET Core MVC, las reglas de conteo y la persistencia con EF Core.

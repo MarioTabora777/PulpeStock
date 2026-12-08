@@ -434,3 +434,6 @@ pulpestock.db-*
 .env.*
 src/PulpeStock.Web/data/
 src/PulpeStock.Web/keys/
+coverage/.resultados/
+.sonarqube/
+.scannerwork/

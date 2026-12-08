@@ -5,12 +5,13 @@ using PulpeStock.Web.Datos;
 namespace PulpeStock.Web.Controllers;
 
 [AllowAnonymous]
+[Route("")]
 public sealed class InicioController : Controller
 {
-    [HttpGet("/")]
+    [HttpGet("")]
     public IActionResult Index() => View();
 
-    [Route("/error/{codigo:int}")]
+    [Route("error/{codigo:int}")]
     public IActionResult Estado(int codigo)
     {
         Response.StatusCode = codigo is >= 400 and <= 599 ? codigo : 404;
@@ -18,7 +19,7 @@ public sealed class InicioController : Controller
         return View();
     }
 
-    [HttpGet("/api/health")]
+    [HttpGet("api/health")]
     [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
     public async Task<IActionResult> Health([FromServices] InventarioDbContext db, CancellationToken cancellationToken)
     {
