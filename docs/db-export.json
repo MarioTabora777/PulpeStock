@@ -1,0 +1,478 @@
+{
+  "generado_at": "2026-12-08T02:22:34.3365422Z",
+  "motor": "sqlite",
+  "tablas": [
+    {
+      "nombre": "AspNetRoleClaims",
+      "filas": 0,
+      "columnas": [
+        {
+          "nombre": "Id",
+          "tipo": "INTEGER",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "RoleId",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "ClaimType",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "ClaimValue",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        }
+      ],
+      "indices": [
+        "IX_AspNetRoleClaims_RoleId"
+      ],
+      "relaciones": [
+        {
+          "columna": "RoleId",
+          "referencia": "AspNetRoles.Id"
+        }
+      ],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "AspNetRoles",
+      "filas": 1,
+      "columnas": [
+        {
+          "nombre": "Id",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "Name",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "NormalizedName",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "ConcurrencyStamp",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        }
+      ],
+      "indices": [
+        "RoleNameIndex",
+        "sqlite_autoindex_AspNetRoles_1"
+      ],
+      "relaciones": [],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "AspNetUserClaims",
+      "filas": 0,
+      "columnas": [
+        {
+          "nombre": "Id",
+          "tipo": "INTEGER",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "UserId",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "ClaimType",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "ClaimValue",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        }
+      ],
+      "indices": [
+        "IX_AspNetUserClaims_UserId"
+      ],
+      "relaciones": [
+        {
+          "columna": "UserId",
+          "referencia": "AspNetUsers.Id"
+        }
+      ],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "AspNetUserLogins",
+      "filas": 0,
+      "columnas": [
+        {
+          "nombre": "LoginProvider",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "ProviderKey",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "ProviderDisplayName",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "UserId",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": false
+        }
+      ],
+      "indices": [
+        "IX_AspNetUserLogins_UserId",
+        "sqlite_autoindex_AspNetUserLogins_1"
+      ],
+      "relaciones": [
+        {
+          "columna": "UserId",
+          "referencia": "AspNetUsers.Id"
+        }
+      ],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "AspNetUserRoles",
+      "filas": 1,
+      "columnas": [
+        {
+          "nombre": "UserId",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "RoleId",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        }
+      ],
+      "indices": [
+        "IX_AspNetUserRoles_RoleId",
+        "sqlite_autoindex_AspNetUserRoles_1"
+      ],
+      "relaciones": [
+        {
+          "columna": "UserId",
+          "referencia": "AspNetUsers.Id"
+        },
+        {
+          "columna": "RoleId",
+          "referencia": "AspNetRoles.Id"
+        }
+      ],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "AspNetUserTokens",
+      "filas": 0,
+      "columnas": [
+        {
+          "nombre": "UserId",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "LoginProvider",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "Name",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "Value",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        }
+      ],
+      "indices": [
+        "sqlite_autoindex_AspNetUserTokens_1"
+      ],
+      "relaciones": [
+        {
+          "columna": "UserId",
+          "referencia": "AspNetUsers.Id"
+        }
+      ],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "AspNetUsers",
+      "filas": 1,
+      "columnas": [
+        {
+          "nombre": "Id",
+          "tipo": "TEXT",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "UserName",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "NormalizedUserName",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "Email",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "NormalizedEmail",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "EmailConfirmed",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "PasswordHash",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "SecurityStamp",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "ConcurrencyStamp",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "PhoneNumber",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "PhoneNumberConfirmed",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "TwoFactorEnabled",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "LockoutEnd",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "LockoutEnabled",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "AccessFailedCount",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        }
+      ],
+      "indices": [
+        "EmailIndex",
+        "UserNameIndex",
+        "sqlite_autoindex_AspNetUsers_1"
+      ],
+      "relaciones": [],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "Conteos",
+      "filas": 3,
+      "columnas": [
+        {
+          "nombre": "Id",
+          "tipo": "INTEGER",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "ProductoId",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "UnidadesSueltas",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "TotalUnidades",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "FechaUtc",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": false
+        }
+      ],
+      "indices": [
+        "IX_Conteos_ProductoId_FechaUtc_Id"
+      ],
+      "relaciones": [
+        {
+          "columna": "ProductoId",
+          "referencia": "Productos.Id"
+        }
+      ],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "PaquetesContados",
+      "filas": 0,
+      "columnas": [
+        {
+          "nombre": "Id",
+          "tipo": "INTEGER",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "Cantidad",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "UnidadesPorPaquete",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "ConteoInventarioId",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        }
+      ],
+      "indices": [
+        "IX_PaquetesContados_ConteoInventarioId"
+      ],
+      "relaciones": [
+        {
+          "columna": "ConteoInventarioId",
+          "referencia": "Conteos.Id"
+        }
+      ],
+      "politicas_rls": []
+    },
+    {
+      "nombre": "Productos",
+      "filas": 3,
+      "columnas": [
+        {
+          "nombre": "Id",
+          "tipo": "INTEGER",
+          "pk": true,
+          "nulo": false
+        },
+        {
+          "nombre": "Nombre",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "Marca",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "Presentacion",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": false
+        },
+        {
+          "nombre": "CodigoBarras",
+          "tipo": "TEXT",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "ExistenciaMinima",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": true
+        },
+        {
+          "nombre": "Activo",
+          "tipo": "INTEGER",
+          "pk": false,
+          "nulo": false
+        }
+      ],
+      "indices": [
+        "IX_Productos_CodigoBarras"
+      ],
+      "relaciones": [],
+      "politicas_rls": []
+    }
+  ]
+}
