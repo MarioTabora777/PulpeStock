@@ -92,4 +92,26 @@ public sealed class EsquemaSqliteTests
         Assert.Equal("Tabla \"especial\"", tabla.Nombre);
         Assert.Equal(1, tabla.Filas);
     }
+
+    [Fact]
+    public async Task TrataLasInstruccionesSqlEnUnNombreDeTablaComoParteDelIdentificador()
+    {
+        await using var conexion = new SqliteConnection("Data Source=:memory:");
+        await conexion.OpenAsync();
+        await using var db = new InventarioDbContext(new DbContextOptionsBuilder<InventarioDbContext>().UseSqlite(conexion).Options);
+        await db.Database.ExecuteSqlRawAsync("""
+            CREATE TABLE Protegida (Id INTEGER PRIMARY KEY);
+            INSERT INTO Protegida VALUES (1);
+            CREATE TABLE "Intento""; DROP TABLE Protegida; --" (Id INTEGER PRIMARY KEY);
+            INSERT INTO "Intento""; DROP TABLE Protegida; --" VALUES (2);
+            """);
+
+        var esquema = await EsquemaSqlite.ExportarAsync(db, TimeProvider.System);
+
+        Assert.Equal(2, esquema.Tablas.Count);
+        Assert.Equal(1, esquema.Tablas.Single(tabla => tabla.Nombre == "Intento\"; DROP TABLE Protegida; --").Filas);
+        await using var consulta = conexion.CreateCommand();
+        consulta.CommandText = "SELECT COUNT(*) FROM Protegida";
+        Assert.Equal(1, Convert.ToInt64(await consulta.ExecuteScalarAsync()));
+    }
 }
