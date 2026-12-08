@@ -1,0 +1,12 @@
+.git
+.vs
+**/bin
+**/obj
+**/TestResults
+tests
+*.db
+*.db-*
+.env
+.env.*
+**/data
+**/keys

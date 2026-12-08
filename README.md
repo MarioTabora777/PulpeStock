@@ -23,6 +23,17 @@ dotnet run --project src/PulpeStock.Web --urls http://localhost:5080
 
 Abrí [PulpeStock](http://localhost:5080). La aplicación crea y actualiza la base local `pulpestock.db` mediante migraciones. Los conteos se almacenan en ese archivo.
 
+La portada es pública. Para habilitar una cuenta local, ejecutá desde PowerShell antes de iniciar:
+
+```powershell
+$env:ASPNETCORE_ENVIRONMENT = 'Development'
+$env:Acceso__CorreoInicial = Read-Host 'Correo inicial'
+$env:Acceso__ClaveInicial = [System.Net.NetworkCredential]::new('', (Read-Host 'Contraseña inicial' -AsSecureString)).Password
+dotnet run --project src/PulpeStock.Web --urls http://localhost:5080
+```
+
+La contraseña inicial debe tener al menos doce caracteres, mayúsculas, minúsculas, un número y un símbolo. La cuenta se crea una vez y obtiene el rol `Encargada`; la contraseña se almacena mediante ASP.NET Core Identity. Entrá por `/login` y accedé al inventario desde `/admin`. Cambiar las variables iniciales no restablece la contraseña de una cuenta existente.
+
 ## Pruebas
 
 ```bash
@@ -78,3 +89,9 @@ La migración de este avance deja activos los productos existentes y conserva su
 ## Arquitectura y decisiones
 
 El [documento de arquitectura](docs/arquitectura.md) presenta las vistas C4 de contexto, contenedores y componentes en Mermaid, con referencias al código. Las decisiones se documentan en [ADR-001: usar SQLite con Entity Framework Core](docs/adr/ADR-001-persistencia.md) y [ADR-002: registrar conteos físicos periódicos](docs/adr/ADR-002-conteos-periodicos.md), incluyendo su contexto y consecuencias.
+
+## Publicación HTTPS
+
+La [guía de publicación](docs/publicacion.md) explica el despliegue Docker en Render, los secretos de la cuenta inicial y las cuatro URLs del entregable. El Blueprint propone una instancia gratuita de demostración cuyo almacenamiento local es temporal; no debe utilizarse para conservar el inventario real.
+
+La aplicación incluye login con bloqueo de intentos, autorización del inventario, healthcheck JSON, encabezados de seguridad, metadatos públicos y una PWA con caché limitada a recursos públicos. La captura y sincronización de conteos sin conexión todavía no están implementadas.

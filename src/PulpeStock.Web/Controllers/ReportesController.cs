@@ -1,4 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
+using PulpeStock.Web.Seguridad;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using PulpeStock.Web.Datos;
@@ -7,6 +9,7 @@ using PulpeStock.Web.Reportes;
 
 namespace PulpeStock.Web.Controllers;
 
+[Authorize(Roles = ConfiguracionAcceso.RolEncargada)]
 public sealed class ReportesController(InventarioDbContext db) : Controller
 {
     [HttpGet]

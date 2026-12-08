@@ -1,0 +1,5 @@
+@{ var codigo = (int)(ViewData["Codigo"] ?? 500); ViewData["Title"] = codigo == 404 ? "Página no encontrada" : "No se pudo completar la solicitud"; ViewData["NoIndex"] = true; }
+<p class="atenuado">Error @codigo</p>
+<h1>@ViewData["Title"]</h1>
+<p class="introduccion">@(codigo == 404 ? "La dirección no existe o cambió. Podés continuar desde el inicio." : "Intentá nuevamente en unos momentos.")</p>
+<div class="acciones"><a class="boton" href="/">Volver al inicio</a></div>

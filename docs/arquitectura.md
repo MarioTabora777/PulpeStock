@@ -4,7 +4,7 @@ PulpeStock permite a la encargada de una pulpería registrar productos y conteos
 
 ## Alcance y criterios de diseño
 
-La aplicación administra el catálogo, su edición y estado activo, los conteos de unidades sueltas y paquetes de tamaños variables, los mínimos y los reportes CSV. Una presentación de una marca es un producto independiente. El código de barras es opcional y debe ser único cuando se registra.
+La aplicación administra el catálogo, su edición y estado activo, los conteos de unidades sueltas y paquetes de tamaños variables, los mínimos y los reportes CSV. Una presentación de una marca es un producto independiente. El código de barras es opcional y debe ser único cuando se registra. La portada es pública; el inventario requiere sesión y el rol `Encargada`, gestionados con ASP.NET Core Identity.
 
 El inventario se expresa como observaciones tomadas en una fecha, no como un saldo actualizado después de cada venta. Las decisiones principales son [usar SQLite con EF Core](adr/ADR-001-persistencia.md) y [registrar conteos periódicos](adr/ADR-002-conteos-periodicos.md).
 
@@ -15,9 +15,11 @@ Los diagramas utilizan los niveles de contexto, contenedores y componentes del m
 ```mermaid
 flowchart LR
     encargada(["Encargada de la pulpería<br/>Persona que revisa las existencias"])
+    visitante(["Visitante<br/>Persona sin sesión"])
     pulpestock["PulpeStock<br/>Sistema de inventario<br/>Catálogo, conteos, mínimos y reportes"]
     encargada -->|Registra productos y conteos; consulta reposición| pulpestock
     pulpestock -->|Muestra historial y permite descargar reportes| encargada
+    visitante -->|Consulta la portada y el formulario de acceso| pulpestock
 ```
 
 La encargada es la usuaria del sistema. Los clientes y proveedores de la pulpería no interactúan directamente con esta aplicación. No existe una integración operativa con ventas, facturación o pedidos a proveedores.
@@ -38,7 +40,7 @@ flowchart LR
 
 La aplicación web procesa formularios y genera las vistas en el servidor. El JavaScript de conteos ayuda a mostrar el cálculo al usuario; las validaciones del servidor siguen siendo necesarias. SQLite es una biblioteca embebida que accede a un archivo: el diagrama representa el almacén de datos, no un segundo servidor o proceso.
 
-Para la ejecución local se utiliza la dirección del README, `http://localhost:5080`. El proceso web necesita acceso de escritura al archivo de la base de datos. `Program.cs` registra el contexto con `UseSqlite` y aplica las migraciones mediante `MigrateAsync` al iniciar.
+Para la ejecución local se utiliza la dirección del README, `http://localhost:5080`. El proceso web necesita acceso de escritura al archivo de la base de datos. `Program.cs` registra el contexto con `UseSqlite` y aplica las migraciones mediante `MigrateAsync` al iniciar. En el despliegue Docker, Render termina HTTPS y reenvía las solicitudes al puerto 10000 del contenedor. La guía de publicación distingue el almacenamiento temporal de la demo de una instalación persistente.
 
 ## C4 nivel 3 componentes de la aplicación web
 
@@ -54,9 +56,12 @@ flowchart TB
         csv["Codificación y escape CSV<br/>ArchivoCsv"]
         contexto["Persistencia<br/>InventarioDbContext y migraciones EF Core"]
         vistas["Presentación<br/>Vistas Razor y recursos estáticos"]
+        acceso["Acceso al inventario<br/>ASP.NET Core Identity, cookies y rol Encargada"]
     end
     sqlite[("Archivo SQLite<br/>pulpestock.db")]
     navegador -->|Solicitudes HTTP| controladores
+    controladores -->|Requiere sesión para el inventario| acceso
+    acceso -->|Persiste usuarios y roles| contexto
     controladores -->|Valida| formularios
     controladores -->|Aplica reglas| inventario
     controladores -->|Consulta| consultas
@@ -95,7 +100,9 @@ La reposición compara el último conteo con el mínimo: incluye cantidades igua
 
 El último conteo puede dejar de representar las existencias actuales después de ventas o compras; su fecha debe acompañar la decisión de reposición. No se calculan ventas a partir de diferencias entre conteos. El sistema tampoco implementa registro de caja, pedidos automáticos ni sincronización sin conexión.
 
-La implementación revisada no tiene autenticación ni roles. El despliegue público, el control de acceso y una estrategia de respaldo y recuperación requieren trabajo específico antes de utilizar la aplicación con datos del negocio fuera del entorno local. Un respaldo de SQLite debe ser consistente; no se debe asumir que copiar el archivo durante una escritura es suficiente.
+La publicación agrega autenticación con Identity, bloqueo de intentos y autorización por rol. Las credenciales iniciales se configuran fuera del repositorio. La demo gratuita en Render utiliza datos de ejemplo y puede perderlos al reiniciar; no se considera almacenamiento de producción. Antes de operar con datos reales se necesita persistencia duradera y una estrategia de respaldo y recuperación. Un respaldo de SQLite debe ser consistente; no se debe asumir que copiar el archivo durante una escritura es suficiente.
+
+El service worker solo conserva recursos públicos y una pantalla de falta de conexión. El inventario privado y las solicitudes de escritura requieren red. Los detalles de operación y las cuatro URLs del entregable están en la [guía de publicación](publicacion.md).
 
 Si se necesitan varias instancias web con muchas escrituras simultáneas, se debe reevaluar la persistencia del ADR-001. Si la encargada puede registrar ventas y entradas verificadas sin perjudicar la atención, un ADR posterior puede ampliar el enfoque de conteos del ADR-002.
 

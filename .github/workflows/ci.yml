@@ -18,3 +18,10 @@ jobs:
           dotnet-version: '10.0.x'
       - run: dotnet restore PulpeStock.sln
       - run: dotnet test PulpeStock.sln --no-restore --configuration Release
+
+  contenedor:
+    needs: pruebas
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --tag pulpestock:ci .

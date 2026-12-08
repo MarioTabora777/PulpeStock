@@ -1,16 +1,19 @@
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using PulpeStock.Web.Inventario;
 
 namespace PulpeStock.Web.Datos;
 
 public sealed class InventarioDbContext(DbContextOptions<InventarioDbContext> options)
-    : DbContext(options)
+    : IdentityDbContext<IdentityUser>(options)
 {
     public DbSet<Producto> Productos => Set<Producto>();
     public DbSet<ConteoInventario> Conteos => Set<ConteoInventario>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        base.OnModelCreating(modelBuilder);
         var producto = modelBuilder.Entity<Producto>();
         producto.Property(p => p.Nombre).HasMaxLength(100);
         producto.Property(p => p.Marca).HasMaxLength(80);

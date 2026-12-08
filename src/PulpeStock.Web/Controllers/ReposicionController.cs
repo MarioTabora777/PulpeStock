@@ -1,4 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
+using PulpeStock.Web.Seguridad;
 using Microsoft.EntityFrameworkCore;
 using PulpeStock.Web.Datos;
 using PulpeStock.Web.Models;
@@ -6,6 +8,7 @@ using PulpeStock.Web.Reportes;
 
 namespace PulpeStock.Web.Controllers;
 
+[Authorize(Roles = ConfiguracionAcceso.RolEncargada)]
 public sealed class ReposicionController(InventarioDbContext db) : Controller
 {
     public async Task<IActionResult> Index(CancellationToken cancellationToken)

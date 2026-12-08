@@ -51,7 +51,7 @@ public sealed class FlujoConteoTests
         Assert.Contains("<td>21</td>", historial);
         Assert.Contains("5 <span>unidades</span>", await cliente.GetStringAsync(marcaB));
 
-        var catalogo = await cliente.GetStringAsync("/");
+        var catalogo = await cliente.GetStringAsync("/Productos");
         Assert.Contains("0 unidades", catalogo);
         Assert.Contains("5 unidades", catalogo);
 
@@ -281,7 +281,11 @@ public sealed class FlujoConteoTests
 
         protected override void ConfigureWebHost(IWebHostBuilder builder) =>
             builder.UseSetting("ConnectionStrings:Inventario", _ancla.ConnectionString)
-                .ConfigureServices(servicios => servicios.AddDataProtection().UseEphemeralDataProtectionProvider());
+                .ConfigureServices(servicios =>
+                {
+                    servicios.AddDataProtection().UseEphemeralDataProtectionProvider();
+                    servicios.AgregarUsuarioDePruebas();
+                });
 
         protected override void Dispose(bool disposing)
         {

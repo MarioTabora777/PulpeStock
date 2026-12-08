@@ -1,23 +1,60 @@
+@inject IConfiguration Configuracion
+@{
+    var origen = (Configuracion["Publicacion:Url"] ?? Configuracion["RENDER_EXTERNAL_URL"] ?? $"{Context.Request.Scheme}://{Context.Request.Host}").TrimEnd('/');
+    var descripcion = "PulpeStock ayuda a una pulpería a registrar productos y conteos físicos, consultar mínimos y preparar la reposición.";
+    var noIndex = ViewData["NoIndex"] as bool? == true || User.Identity?.IsAuthenticated == true;
+}
 <!DOCTYPE html>
 <html lang="es-HN">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>@ViewData["Title"] · PulpeStock</title>
+    <meta name="description" content="@descripcion" />
+    <meta name="theme-color" content="#173926" />
+    <meta name="learn-verification" content="LEARN-CAP-33FEE1B7" />
+    <meta name="robots" content="@(noIndex ? "noindex, nofollow" : "index, follow")" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_HN" />
+    <meta property="og:site_name" content="PulpeStock" />
+    <meta property="og:title" content="PulpeStock · Inventario para tu pulpería" />
+    <meta property="og:description" content="@descripcion" />
+    <meta property="og:url" content="@origen/" />
+    <meta property="og:image" content="@origen/icons/compartir.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="@origen/" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 </head>
 <body>
     <header class="cabecera">
         <nav class="contenedor navegacion" aria-label="Principal">
-            <a class="nombre-app" asp-controller="Productos" asp-action="Index">PulpeStock</a>
-            <a asp-controller="Productos" asp-action="Index">Productos</a>
-            <a asp-controller="Reposicion" asp-action="Index">Reposición</a>
-            <a asp-controller="Reportes" asp-action="Index">Reportes</a>
+            <a class="nombre-app" href="/">PulpeStock</a>
+            @if (User.Identity?.IsAuthenticated == true)
+            {
+                <a href="/admin">Panel</a>
+                <a asp-controller="Productos" asp-action="Index">Productos</a>
+                <a asp-controller="Reposicion" asp-action="Index">Reposición</a>
+                <a asp-controller="Reportes" asp-action="Index">Reportes</a>
+                <form action="/salir" method="post" class="salir">@Html.AntiForgeryToken()<button type="submit">Cerrar sesión</button></form>
+            }
+            else
+            {
+                <a href="/login">Iniciar sesión</a>
+            }
         </nav>
     </header>
     <main class="contenedor contenido">
+        @if (Configuracion.GetValue<bool>("Demostracion:Habilitada"))
+        {
+            <p class="aviso-demo">Demostración académica con datos de ejemplo. Los registros pueden restablecerse al reiniciar el servicio.</p>
+        }
         @RenderBody()
     </main>
+    <footer class="contenedor pie">PulpeStock · Conteos físicos con fecha e historial</footer>
+    <script src="~/js/pwa.js" asp-append-version="true" defer></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

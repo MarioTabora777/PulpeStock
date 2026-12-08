@@ -432,3 +432,5 @@ pulpestock.db
 pulpestock.db-*
 .env
 .env.*
+src/PulpeStock.Web/data/
+src/PulpeStock.Web/keys/

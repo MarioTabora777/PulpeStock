@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: pulpestock-demo
+    runtime: docker
+    plan: free
+    autoDeployTrigger: checksPass
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: ASPNETCORE_FORWARDEDHEADERS_ENABLED
+        value: "true"
+      - key: Demostracion__Habilitada
+        value: "true"
+      - key: Acceso__CorreoInicial
+        sync: false
+      - key: Acceso__ClaveInicial
+        sync: false

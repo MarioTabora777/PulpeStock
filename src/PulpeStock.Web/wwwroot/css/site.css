@@ -92,6 +92,19 @@ input, select {
 .input-validation-error { border-color: var(--error); }
 .filtros { margin-bottom: 1.5rem; }
 
+.presentacion { padding-block: clamp(1rem, 6vw, 4rem); }
+.presentacion h1 { max-width: 48rem; font-size: clamp(2rem, 5.5vw, 4rem); letter-spacing: -.035em; }
+.etiqueta { color: var(--verde); font-size: .88rem; font-weight: 750; margin-bottom: .7rem; }
+.introduccion { margin-top: 1rem; }
+.principal { max-width: 44rem; font-size: 1.15rem; color: var(--texto-suave); }
+.cuadricula { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+.pasos { margin-block: 1.5rem; }
+.acceso { max-width: 38rem; margin-inline: auto; }
+.salir { margin-left: auto; }
+.salir button { font: inherit; color: #fff; background: transparent; border: 1px solid #a6bba9; padding: .4rem .7rem; border-radius: .4rem; cursor: pointer; }
+.pie { padding-block: 1.5rem; font-size: .88rem; color: var(--texto-suave); border-top: 1px solid var(--borde); }
+.aviso-demo { padding: .65rem .85rem; background: #fff5d8; border: 1px solid #d9c690; border-radius: .4rem; margin-bottom: 1.5rem; font-size: .9rem; }
+
 @media (max-width: 36rem) {
     .navegacion { gap: 1.25rem; }
     .fila-paquete { grid-template-columns: 1fr 1fr; }

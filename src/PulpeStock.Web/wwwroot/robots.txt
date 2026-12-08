@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /admin
+Disallow: /Productos
+Disallow: /Reposicion
+Disallow: /Reportes
+Disallow: /error/

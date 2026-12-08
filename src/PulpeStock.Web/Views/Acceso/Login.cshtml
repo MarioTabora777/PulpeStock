@@ -1,0 +1,25 @@
+@model InicioSesion
+@{
+    ViewData["Title"] = "Iniciar sesión";
+    ViewData["NoIndex"] = true;
+}
+<section class="acceso">
+    <p class="atenuado">Acceso al inventario</p>
+    <h1>Iniciar sesión</h1>
+    <p class="introduccion">Ingresá con la cuenta habilitada para administrar la pulpería.</p>
+    <form class="tarjeta formulario" method="post" action="/login">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="returnUrl" value="@Context.Request.Query["ReturnUrl"]" />
+        <div asp-validation-summary="All" class="errores" role="alert"></div>
+        <div class="campo">
+            <label asp-for="Correo">Correo electrónico</label>
+            <input asp-for="Correo" type="email" autocomplete="username" required />
+        </div>
+        <div class="campo">
+            <label asp-for="Clave">Contraseña</label>
+            <input asp-for="Clave" autocomplete="current-password" required />
+        </div>
+        <button class="boton" type="submit">Entrar al inventario</button>
+    </form>
+    <p class="introduccion atenuado">Si no tenés acceso, consultá a la persona responsable de la aplicación.</p>
+</section>
