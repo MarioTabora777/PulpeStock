@@ -55,12 +55,12 @@
 <template id="fila-paquete">
     <div class="fila-paquete" data-paquete>
         <div class="campo">
-            <label data-label="Cantidad">Cantidad de paquetes</label>
-            <input type="number" min="1" max="2147483647" step="1" inputmode="numeric" data-campo="Cantidad" />
+            <label for="paquete-cantidad" data-label="Cantidad">Cantidad de paquetes</label>
+            <input id="paquete-cantidad" type="number" min="1" max="2147483647" step="1" inputmode="numeric" data-campo="Cantidad" />
         </div>
         <div class="campo">
-            <label data-label="UnidadesPorPaquete">Unidades por paquete</label>
-            <input type="number" min="1" max="2147483647" step="1" inputmode="numeric" data-campo="UnidadesPorPaquete" />
+            <label for="paquete-unidades" data-label="UnidadesPorPaquete">Unidades por paquete</label>
+            <input id="paquete-unidades" type="number" min="1" max="2147483647" step="1" inputmode="numeric" data-campo="UnidadesPorPaquete" />
         </div>
         <button class="boton-secundario" type="button" data-quitar>Quitar</button>
     </div>

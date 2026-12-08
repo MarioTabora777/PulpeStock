@@ -10,7 +10,7 @@ Desde PowerShell, con el SDK de .NET 10 instalado:
 
 El script ejecuta la suite en Release con Coverlet, genera `coverage/lcov.info` y falla si las pruebas no pasan o la cobertura de líneas queda por debajo del 60 %. Las rutas del informe son relativas al repositorio para que pueda consultarse fuera del equipo que lo generó.
 
-La medición incluida en este cambio registró **101 pruebas aprobadas, 662 líneas cubiertas de 705 instrumentadas: 93,90 %**. El informe es una captura de esa ejecución; debe regenerarse al cambiar el código o las pruebas. Los resultados de una ejecución posterior pueden variar.
+La medición incluida en este cambio registró **102 pruebas aprobadas, 662 líneas cubiertas de 705 instrumentadas: 93,90 %**. El informe es una captura de esa ejecución; debe regenerarse al cambiar el código o las pruebas. Los resultados de una ejecución posterior pueden variar.
 
 El alcance es el ensamblado `PulpeStock.Web`, incluidas sus reglas, controladores, seguridad, persistencia y las expresiones Razor instrumentadas. Se excluyen las migraciones y el snapshot generados por Entity Framework, los atributos de código generado y el propio ensamblado de pruebas. La herramienta de consola de exportación no forma parte de este porcentaje.
 
@@ -50,6 +50,20 @@ Después de estos cambios, las 101 pruebas siguen aprobadas. La compilación loc
 
 La cobertura del LCOV incluido es **93,90 %**. El SHA que se entregue como corrección debe corresponder al commit que cambia los controladores y `Program.cs`, no solamente al que instala el analizador.
 
-La clave pública del proyecto, el número de code smells, los bugs, las vulnerabilidades, la duplicación, las líneas analizadas y el estado del Quality Gate se toman del análisis publicado en Sonar. No están disponibles hasta configurar el servicio y completar su primera ejecución. El umbral del curso debe comprobarse además del Quality Gate, porque sus condiciones pueden ser distintas.
+El [proyecto público](https://sonarcloud.io/dashboard?id=MarioTabora777_PulpeStock) tiene la clave `MarioTabora777_PulpeStock` y pertenece a la organización `mariotabora777`.
+
+El primer análisis mediante CI, sobre el commit `e5b3983`, registró Quality Gate aprobado, 27 code smells, 2,7 % de duplicación y 2111 líneas de código. También registró dos bugs de asociación entre campos y etiquetas en la plantilla de paquetes y un hallazgo S2077 en el exportador SQLite. Esta captura precede a las correcciones posteriores; el umbral del curso se comprueba además del Quality Gate, porque sus condiciones son distintas.
+
+Sonar informó 80,4 % de cobertura de líneas y 81,4 % en su métrica combinada de cobertura. Estos porcentajes no son el 93,90 % del LCOV: su alcance incluye también el exportador de consola y JavaScript sin cobertura importada, y contabiliza las líneas ejecutables con sus propios analizadores. Para el campo que lee `coverage/lcov.info` se utiliza el porcentaje calculado desde ese archivo.
+
+### Revisión del exportador SQLite
+
+El hallazgo S2077 se revisó siguiendo el origen y el uso del identificador: `LeerNombres` obtiene los nombres de `sqlite_schema`, no de parámetros de una petición; `Citar` envuelve cada nombre entre comillas dobles y duplica las comillas internas. El resto de las consultas de metadatos utiliza parámetros `$tabla`. SQLite no permite sustituir un identificador de tabla por un parámetro de valor.
+
+Además de la prueba existente con comillas en un nombre, `TrataLasInstruccionesSqlEnUnNombreDeTablaComoParteDelIdentificador` crea una tabla cuyo nombre incluye una comilla, punto y coma y `DROP TABLE`. Comprueba que se exporta como un solo identificador y que una segunda tabla conserva sus datos. La prueba pasó sin modificar la consulta de producción.
+
+La conclusión de esta revisión es **falso positivo** para esta consulta concreta. La clasificación debe registrarse en el hallazgo de Sonar con esta justificación; agregar esta documentación no cambia su estado en el servicio. Las reglas de seguridad siguen habilitadas. Un origen distinto de los nombres o un cambio en el escape requeriría otra revisión.
+
+Las etiquetas de la plantilla de paquetes ahora declaran sus atributos `for` y los inputs sus `id`. `numerarFilas` sigue asignando identificadores únicos y actualizando cada asociación al agregar o quitar filas.
 
 Referencias: [alta con GitHub](https://docs.sonarsource.com/sonarqube-cloud/getting-started/github), [análisis con GitHub Actions](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/ci-based-analysis/github-actions-for-sonarcloud), [cobertura en .NET](https://docs.sonarsource.com/sonarqube-cloud/analyzing-source-code/test-coverage/dotnet-test-coverage).
