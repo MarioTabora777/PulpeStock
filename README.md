@@ -95,3 +95,7 @@ El [documento de arquitectura](docs/arquitectura.md) presenta las vistas C4 de c
 La [guía de publicación](docs/publicacion.md) explica el despliegue Docker en Render, los secretos de la cuenta inicial y las cuatro URLs del entregable. El Blueprint propone una instancia gratuita de demostración cuyo almacenamiento local es temporal; no debe utilizarse para conservar el inventario real.
 
 La aplicación incluye login con bloqueo de intentos, autorización del inventario, healthcheck JSON, encabezados de seguridad, metadatos públicos y una PWA con caché limitada a recursos públicos. La captura y sincronización de conteos sin conexión todavía no están implementadas.
+
+## Modelo de datos exportado
+
+El [esquema JSON](docs/db-export.json) contiene las tablas, filas, columnas, llaves e índices de una base local de demostración del proyecto. La [documentación de la exportación](docs/modelo-datos.md) explica el origen, el alcance y cómo regenerarlo desde un archivo SQLite o descargarlo desde el panel privado. Las políticas RLS se informan vacías porque SQLite no las implementa; el control de acceso por rol se aplica en los endpoints de la aplicación.

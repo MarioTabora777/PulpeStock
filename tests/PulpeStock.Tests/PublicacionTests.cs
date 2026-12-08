@@ -34,6 +34,7 @@ public sealed class PublicacionTests
 
     [Theory]
     [InlineData("/admin")]
+    [InlineData("/admin/exportar-esquema")]
     [InlineData("/Productos")]
     [InlineData("/Productos/Nuevo")]
     [InlineData("/Reposicion")]
@@ -197,6 +198,26 @@ public sealed class PublicacionTests
         Assert.Contains("LEARN-CAP-33FEE1B7", await cliente.GetStringAsync("/verificacion.txt"));
         Assert.Contains("Disallow: /admin", await cliente.GetStringAsync("/robots.txt"));
         Assert.Contains("ARCHIVOS_PUBLICOS.includes", await cliente.GetStringAsync("/service-worker.js"));
+    }
+
+    [Fact]
+    public async Task LaEncargadaDescargaElEsquemaConRecuentosDeSuInstalacion()
+    {
+        using var app = new AplicacionPublica();
+        using var cliente = app.CrearCliente();
+        using var login = await Entrar(cliente, app.ClaveInicial);
+        using var respuesta = await cliente.GetAsync("/admin/exportar-esquema");
+        Assert.Equal(HttpStatusCode.OK, respuesta.StatusCode);
+        Assert.Equal("application/json", respuesta.Content.Headers.ContentType?.MediaType);
+        Assert.Equal("db-export.json", respuesta.Content.Headers.ContentDisposition?.FileName?.Trim('"'));
+        Assert.True(respuesta.Headers.CacheControl?.NoStore);
+        var contenido = await respuesta.Content.ReadAsStringAsync();
+        Assert.DoesNotContain(app.ClaveInicial, contenido);
+        Assert.DoesNotContain(AplicacionPublica.Correo, contenido);
+        using var json = JsonDocument.Parse(contenido);
+        var tablas = json.RootElement.GetProperty("tablas").EnumerateArray().ToArray();
+        Assert.Equal(10, tablas.Length);
+        Assert.Equal(1, tablas.Single(tabla => tabla.GetProperty("nombre").GetString() == "AspNetUsers").GetProperty("filas").GetInt64());
     }
 
     private static async Task<HttpResponseMessage> Entrar(HttpClient cliente, string clave, string? retorno = null)

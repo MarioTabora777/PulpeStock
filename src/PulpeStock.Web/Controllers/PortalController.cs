@@ -8,7 +8,7 @@ namespace PulpeStock.Web.Controllers;
 
 [Authorize(Roles = ConfiguracionAcceso.RolEncargada)]
 [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
-public sealed class PortalController(InventarioDbContext db) : Controller
+public sealed class PortalController(InventarioDbContext db, TimeProvider reloj) : Controller
 {
     [HttpGet("/admin")]
     public async Task<IActionResult> Index(CancellationToken cancellationToken)
@@ -16,5 +16,12 @@ public sealed class PortalController(InventarioDbContext db) : Controller
         ViewData["ProductosActivos"] = await db.Productos.CountAsync(producto => producto.Activo, cancellationToken);
         ViewData["Conteos"] = await db.Conteos.CountAsync(cancellationToken);
         return View();
+    }
+
+    [HttpGet("/admin/exportar-esquema")]
+    public async Task<IActionResult> ExportarEsquema(CancellationToken cancellationToken)
+    {
+        var esquema = await EsquemaSqlite.ExportarAsync(db, reloj, cancellationToken);
+        return File(EsquemaSqlite.Serializar(esquema), "application/json; charset=utf-8", "db-export.json");
     }
 }
