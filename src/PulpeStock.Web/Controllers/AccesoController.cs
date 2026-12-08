@@ -8,13 +8,14 @@ namespace PulpeStock.Web.Controllers;
 
 [AllowAnonymous]
 [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
+[Route("")]
 public sealed class AccesoController(SignInManager<IdentityUser> acceso) : Controller
 {
-    [HttpGet("/login")]
+    [HttpGet("login")]
     public IActionResult Login() => User.Identity?.IsAuthenticated == true
         ? Redirect("/admin") : View(new InicioSesion());
 
-    [HttpPost("/login")]
+    [HttpPost("login")]
     [ValidateAntiForgeryToken]
     [EnableRateLimiting("acceso")]
     public async Task<IActionResult> Login(InicioSesion entrada, string? returnUrl = null)
@@ -30,7 +31,7 @@ public sealed class AccesoController(SignInManager<IdentityUser> acceso) : Contr
             isPersistent: false, lockoutOnFailure: true);
         if (resultado.Succeeded)
         {
-            return Url.IsLocalUrl(returnUrl) ? LocalRedirect(returnUrl!) : Redirect("/admin");
+            return Url.IsLocalUrl(returnUrl) ? LocalRedirect(returnUrl) : Redirect("/admin");
         }
 
         entrada.Clave = string.Empty;
@@ -39,7 +40,7 @@ public sealed class AccesoController(SignInManager<IdentityUser> acceso) : Contr
         return View(entrada);
     }
 
-    [HttpPost("/salir")]
+    [HttpPost("salir")]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Salir()
     {
@@ -47,7 +48,7 @@ public sealed class AccesoController(SignInManager<IdentityUser> acceso) : Contr
         return Redirect("/");
     }
 
-    [HttpGet("/acceso-denegado")]
+    [HttpGet("acceso-denegado")]
     public IActionResult Denegado()
     {
         Response.StatusCode = StatusCodes.Status403Forbidden;

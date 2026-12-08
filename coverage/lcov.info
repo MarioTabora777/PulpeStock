@@ -1,4 +1,7 @@
 SF:src/PulpeStock.Web/Program.cs
+FN:65,System.Void Program::.ctor()
+FNDA:0,System.Void Program::.ctor()
+DA:66,0
 FN:7,System.Void Program/<<Main>$>d__0::MoveNext()
 FNDA:80,System.Void Program/<<Main>$>d__0::MoveNext()
 DA:8,80
@@ -43,19 +46,19 @@ DA:58,80
 DA:59,80
 DA:60,80
 DA:62,80
-BRDA:9,67,0,0
-BRDA:9,67,1,80
-BRDA:21,243,0,0
-BRDA:21,243,1,80
-BRDA:35,634,0,0
-BRDA:35,634,1,80
-BRDA:41,950,0,19
-BRDA:41,950,1,80
-LF:42
+BRDA:9,79,0,0
+BRDA:9,79,1,80
+BRDA:21,255,0,0
+BRDA:21,255,1,80
+BRDA:35,646,0,0
+BRDA:35,646,1,80
+BRDA:41,962,0,19
+BRDA:41,962,1,80
+LF:43
 LH:38
 BRF:8
 BRH:5
-FNF:1
+FNF:2
 FNH:1
 end_of_record
 SF:src/PulpeStock.Web/Views/Acceso/Denegado.cshtml
@@ -1176,47 +1179,47 @@ FNF:4
 FNH:4
 end_of_record
 SF:src/PulpeStock.Web/Controllers/AccesoController.cs
-FN:13,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Login()
+FN:14,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Login()
 FNDA:11,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Login()
-DA:14,11
 DA:15,11
-BRDA:14,12,0,0
-BRDA:14,12,1,11
-BRDA:14,23,0,11
-BRDA:14,23,1,0
-FN:52,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Denegado()
+DA:16,11
+BRDA:15,12,0,0
+BRDA:15,12,1,11
+BRDA:15,23,0,11
+BRDA:15,23,1,0
+FN:53,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Denegado()
 FNDA:0,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Denegado()
-DA:53,0
 DA:54,0
-FN:10,System.Void PulpeStock.Web.Controllers.AccesoController::.ctor(Microsoft.AspNetCore.Identity.SignInManager`1<Microsoft.AspNetCore.Identity.IdentityUser>)
+DA:55,0
+FN:11,System.Void PulpeStock.Web.Controllers.AccesoController::.ctor(Microsoft.AspNetCore.Identity.SignInManager`1<Microsoft.AspNetCore.Identity.IdentityUser>)
 FNDA:23,System.Void PulpeStock.Web.Controllers.AccesoController::.ctor(Microsoft.AspNetCore.Identity.SignInManager`1<Microsoft.AspNetCore.Identity.IdentityUser>)
-DA:11,23
-FN:21,System.Void PulpeStock.Web.Controllers.AccesoController/<Login>d__3::MoveNext()
+DA:12,23
+FN:22,System.Void PulpeStock.Web.Controllers.AccesoController/<Login>d__3::MoveNext()
 FNDA:11,System.Void PulpeStock.Web.Controllers.AccesoController/<Login>d__3::MoveNext()
-DA:22,11
-DA:24,0
+DA:23,11
 DA:25,0
 DA:26,0
-DA:29,11
+DA:27,0
 DA:30,11
 DA:31,11
-DA:33,4
-DA:36,7
+DA:32,11
+DA:34,4
 DA:37,7
 DA:38,7
 DA:39,7
-DA:40,11
-BRDA:22,31,0,0
-BRDA:22,31,1,11
-BRDA:31,223,0,4
-BRDA:33,242,0,4
-BRDA:33,242,1,0
-BRDA:31,223,1,7
-FN:45,System.Void PulpeStock.Web.Controllers.AccesoController/<Salir>d__4::MoveNext()
+DA:40,7
+DA:41,11
+BRDA:23,31,0,0
+BRDA:23,31,1,11
+BRDA:32,223,0,4
+BRDA:34,242,0,4
+BRDA:34,242,1,0
+BRDA:32,223,1,7
+FN:46,System.Void PulpeStock.Web.Controllers.AccesoController/<Salir>d__4::MoveNext()
 FNDA:1,System.Void PulpeStock.Web.Controllers.AccesoController/<Salir>d__4::MoveNext()
-DA:46,1
 DA:47,1
 DA:48,1
+DA:49,1
 LF:21
 LH:16
 BRF:10
@@ -1225,21 +1228,20 @@ FNF:5
 FNH:4
 end_of_record
 SF:src/PulpeStock.Web/Controllers/InicioController.cs
-FN:10,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Index()
+FN:11,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Index()
 FNDA:3,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Index()
-DA:11,3
-FN:15,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Estado(System.Int32)
+DA:12,3
+FN:16,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Estado(System.Int32)
 FNDA:15,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Estado(System.Int32)
-DA:16,15
 DA:17,15
 DA:18,15
-BRDA:16,12,0,15
-BRDA:16,12,1,0
-BRDA:16,20,0,0
-BRDA:16,20,1,15
-FN:24,System.Void PulpeStock.Web.Controllers.InicioController/<Health>d__2::MoveNext()
+DA:19,15
+BRDA:17,12,0,15
+BRDA:17,12,1,0
+BRDA:17,20,0,0
+BRDA:17,20,1,15
+FN:25,System.Void PulpeStock.Web.Controllers.InicioController/<Health>d__2::MoveNext()
 FNDA:1,System.Void PulpeStock.Web.Controllers.InicioController/<Health>d__2::MoveNext()
-DA:25,1
 DA:26,1
 DA:27,1
 DA:28,1
@@ -1247,10 +1249,11 @@ DA:29,1
 DA:30,1
 DA:31,1
 DA:32,1
-BRDA:26,134,0,0
-BRDA:26,134,1,1
-BRDA:26,149,0,0
-BRDA:26,149,1,1
+DA:33,1
+BRDA:27,134,0,0
+BRDA:27,134,1,1
+BRDA:27,149,0,0
+BRDA:27,149,1,1
 LF:12
 LH:12
 BRF:8
@@ -1259,20 +1262,20 @@ FNF:3
 FNH:3
 end_of_record
 SF:src/PulpeStock.Web/Controllers/PortalController.cs
-FN:10,System.Void PulpeStock.Web.Controllers.PortalController::.ctor(PulpeStock.Web.Datos.InventarioDbContext,System.TimeProvider)
+FN:11,System.Void PulpeStock.Web.Controllers.PortalController::.ctor(PulpeStock.Web.Datos.InventarioDbContext,System.TimeProvider)
 FNDA:2,System.Void PulpeStock.Web.Controllers.PortalController::.ctor(PulpeStock.Web.Datos.InventarioDbContext,System.TimeProvider)
-DA:11,2
-FN:23,System.Void PulpeStock.Web.Controllers.PortalController/<ExportarEsquema>d__4::MoveNext()
+DA:12,2
+FN:24,System.Void PulpeStock.Web.Controllers.PortalController/<ExportarEsquema>d__4::MoveNext()
 FNDA:1,System.Void PulpeStock.Web.Controllers.PortalController/<ExportarEsquema>d__4::MoveNext()
-DA:24,1
 DA:25,1
 DA:26,1
-FN:15,System.Void PulpeStock.Web.Controllers.PortalController/<Index>d__3::MoveNext()
+DA:27,1
+FN:16,System.Void PulpeStock.Web.Controllers.PortalController/<Index>d__3::MoveNext()
 FNDA:1,System.Void PulpeStock.Web.Controllers.PortalController/<Index>d__3::MoveNext()
-DA:16,1
 DA:17,1
 DA:18,1
 DA:19,1
+DA:20,1
 LF:8
 LH:8
 BRF:0

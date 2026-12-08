@@ -11,10 +11,10 @@ public sealed class InventarioDbContext(DbContextOptions<InventarioDbContext> op
     public DbSet<Producto> Productos => Set<Producto>();
     public DbSet<ConteoInventario> Conteos => Set<ConteoInventario>();
 
-    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    protected override void OnModelCreating(ModelBuilder builder)
     {
-        base.OnModelCreating(modelBuilder);
-        var producto = modelBuilder.Entity<Producto>();
+        base.OnModelCreating(builder);
+        var producto = builder.Entity<Producto>();
         producto.Property(p => p.Nombre).HasMaxLength(100);
         producto.Property(p => p.Marca).HasMaxLength(80);
         producto.Property(p => p.Presentacion).HasMaxLength(80);
@@ -23,7 +23,7 @@ public sealed class InventarioDbContext(DbContextOptions<InventarioDbContext> op
         producto.HasIndex(p => p.CodigoBarras).IsUnique();
         producto.HasMany(p => p.Conteos).WithOne().HasForeignKey(c => c.ProductoId);
 
-        var conteo = modelBuilder.Entity<ConteoInventario>();
+        var conteo = builder.Entity<ConteoInventario>();
         conteo.HasIndex(c => new { c.ProductoId, c.FechaUtc, c.Id });
         conteo.OwnsMany(c => c.Paquetes, paquetes =>
         {
