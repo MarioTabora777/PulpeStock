@@ -1,0 +1,1626 @@
+SF:src/PulpeStock.Web/Program.cs
+FN:7,System.Void Program/<<Main>$>d__0::MoveNext()
+FNDA:80,System.Void Program/<<Main>$>d__0::MoveNext()
+DA:8,80
+DA:9,80
+DA:10,80
+DA:12,80
+DA:13,80
+DA:14,80
+DA:15,80
+DA:16,80
+DA:17,80
+DA:18,80
+DA:19,80
+DA:20,80
+DA:21,80
+DA:23,0
+DA:24,0
+DA:25,0
+DA:28,80
+DA:30,80
+DA:32,80
+DA:33,80
+DA:34,80
+DA:35,80
+DA:37,0
+DA:39,80
+DA:41,80
+DA:43,19
+DA:46,80
+DA:47,80
+DA:48,80
+DA:49,80
+DA:50,80
+DA:51,80
+DA:52,80
+DA:53,80
+DA:54,80
+DA:55,80
+DA:56,80
+DA:57,80
+DA:58,80
+DA:59,80
+DA:60,80
+DA:62,80
+BRDA:9,67,0,0
+BRDA:9,67,1,80
+BRDA:21,243,0,0
+BRDA:21,243,1,80
+BRDA:35,634,0,0
+BRDA:35,634,1,80
+BRDA:41,950,0,19
+BRDA:41,950,1,80
+LF:42
+LH:38
+BRF:8
+BRH:5
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Acceso/Denegado.cshtml
+FN:0,System.Void AspNetCoreGeneratedDocument.Views_Acceso_Denegado/<ExecuteAsync>d__0::MoveNext()
+FNDA:0,System.Void AspNetCoreGeneratedDocument.Views_Acceso_Denegado/<ExecuteAsync>d__0::MoveNext()
+DA:1,0
+LF:1
+LH:0
+BRF:0
+BRH:0
+FNF:1
+FNH:0
+end_of_record
+SF:src/PulpeStock.Web/Views/Acceso/Login.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Acceso_Login/<ExecuteAsync>d__19::MoveNext()
+FNDA:18,System.Void AspNetCoreGeneratedDocument.Views_Acceso_Login/<ExecuteAsync>d__19::MoveNext()
+DA:3,18
+DA:4,18
+BRDA:4,371,0,18
+BRDA:4,371,1,18
+LF:2
+LH:2
+BRF:2
+BRH:2
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Inicio/Estado.cshtml
+FN:0,System.Void AspNetCoreGeneratedDocument.Views_Inicio_Estado/<ExecuteAsync>d__0::MoveNext()
+FNDA:45,System.Void AspNetCoreGeneratedDocument.Views_Inicio_Estado/<ExecuteAsync>d__0::MoveNext()
+DA:1,45
+DA:2,15
+DA:3,15
+DA:4,15
+BRDA:1,31,0,0
+BRDA:1,31,1,15
+BRDA:1,67,0,7
+BRDA:1,67,1,8
+BRDA:4,182,0,7
+BRDA:4,182,1,8
+LF:4
+LH:4
+BRF:6
+BRH:5
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Inicio/Index.cshtml
+FN:0,System.Void AspNetCoreGeneratedDocument.Views_Inicio_Index/<ExecuteAsync>d__0::MoveNext()
+FNDA:3,System.Void AspNetCoreGeneratedDocument.Views_Inicio_Index/<ExecuteAsync>d__0::MoveNext()
+DA:1,3
+LF:1
+LH:1
+BRF:0
+BRH:0
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Portal/Index.cshtml
+FN:0,System.Void AspNetCoreGeneratedDocument.Views_Portal_Index/<ExecuteAsync>d__0::MoveNext()
+FNDA:2,System.Void AspNetCoreGeneratedDocument.Views_Portal_Index/<ExecuteAsync>d__0::MoveNext()
+DA:1,2
+DA:4,1
+DA:5,1
+LF:3
+LH:3
+BRF:0
+BRH:0
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Productos/Contar.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Productos_Contar/<ExecuteAsync>d__34::MoveNext()
+FNDA:26,System.Void AspNetCoreGeneratedDocument.Views_Productos_Contar/<ExecuteAsync>d__34::MoveNext()
+DA:3,26
+DA:4,26
+DA:6,22
+DA:9,26
+DA:11,78
+DA:13,26
+BRDA:4,73,0,22
+BRDA:4,73,1,26
+BRDA:6,234,0,0
+BRDA:6,234,1,26
+BRDA:9,491,0,26
+BRDA:9,491,1,26
+BRDA:11,900,0,0
+BRDA:11,900,1,26
+BRDA:13,1254,0,26
+BRDA:13,1254,1,26
+LF:6
+LH:6
+BRF:10
+BRH:8
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Productos/Detalle.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Productos_Detalle/<ExecuteAsync>d__17::MoveNext()
+FNDA:14,System.Void AspNetCoreGeneratedDocument.Views_Productos_Detalle/<ExecuteAsync>d__17::MoveNext()
+DA:3,14
+DA:4,14
+DA:5,14
+DA:11,14
+DA:12,28
+DA:13,14
+DA:15,1
+DA:19,14
+DA:20,14
+DA:22,11
+DA:29,14
+DA:30,28
+DA:37,14
+DA:43,10
+DA:44,10
+DA:50,14
+DA:52,5
+DA:53,5
+DA:62,14
+DA:65,14
+DA:79,52
+DA:82,16
+DA:83,16
+DA:85,16
+DA:86,52
+DA:88,20
+BRDA:5,414,0,14
+BRDA:5,414,1,14
+BRDA:13,675,0,1
+BRDA:13,675,1,14
+BRDA:15,859,0,0
+BRDA:15,859,1,14
+BRDA:19,1119,0,14
+BRDA:19,1119,1,14
+BRDA:20,1281,0,11
+BRDA:20,1440,0,0
+BRDA:20,1440,1,11
+BRDA:22,1700,0,11
+BRDA:22,1700,1,11
+BRDA:20,1281,1,14
+BRDA:29,1874,0,3
+BRDA:29,1874,1,11
+BRDA:30,2030,0,3
+BRDA:30,2030,1,11
+BRDA:30,2117,0,0
+BRDA:30,2117,1,14
+BRDA:30,2419,0,14
+BRDA:30,2419,1,14
+BRDA:37,2571,0,4
+BRDA:37,2571,1,10
+BRDA:50,2791,0,5
+BRDA:53,2851,0,2
+BRDA:53,2859,0,2
+BRDA:53,2873,0,2
+BRDA:50,2791,1,9
+BRDA:53,2851,1,14
+BRDA:53,2859,1,14
+BRDA:53,2873,1,14
+BRDA:53,3079,0,0
+BRDA:53,3079,1,14
+BRDA:62,3339,0,14
+BRDA:62,3339,1,14
+BRDA:65,3503,0,10
+BRDA:79,3873,1,16
+BRDA:86,3835,1,10
+BRDA:86,3835,0,16
+BRDA:79,3873,0,10
+BRDA:65,3503,1,14
+LF:26
+LH:26
+BRF:42
+BRH:38
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Productos/Editar.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Productos_Editar/<ExecuteAsync>d__16::MoveNext()
+FNDA:21,System.Void AspNetCoreGeneratedDocument.Views_Productos_Editar/<ExecuteAsync>d__16::MoveNext()
+DA:3,21
+DA:4,21
+DA:6,21
+DA:8,21
+BRDA:4,265,0,0
+BRDA:4,265,1,21
+BRDA:6,512,0,21
+BRDA:6,512,1,21
+BRDA:6,827,0,0
+BRDA:6,827,1,21
+BRDA:8,1119,0,21
+BRDA:8,1119,1,21
+LF:4
+LH:4
+BRF:8
+BRH:6
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Productos/Error.cshtml
+FN:1,System.Void AspNetCoreGeneratedDocument.Views_Productos_Error/<ExecuteAsync>d__8::MoveNext()
+FNDA:0,System.Void AspNetCoreGeneratedDocument.Views_Productos_Error/<ExecuteAsync>d__8::MoveNext()
+DA:2,0
+BRDA:2,288,0,0
+BRDA:2,288,1,0
+LF:1
+LH:0
+BRF:2
+BRH:0
+FNF:1
+FNH:0
+end_of_record
+SF:src/PulpeStock.Web/Views/Productos/Inactivo.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Productos_Inactivo/<ExecuteAsync>d__8::MoveNext()
+FNDA:2,System.Void AspNetCoreGeneratedDocument.Views_Productos_Inactivo/<ExecuteAsync>d__8::MoveNext()
+DA:3,2
+DA:6,6
+DA:8,2
+BRDA:6,265,0,0
+BRDA:6,265,1,2
+BRDA:8,517,0,2
+BRDA:8,517,1,2
+LF:3
+LH:3
+BRF:4
+BRH:3
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Productos/Index.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Productos_Index/<ExecuteAsync>d__19::MoveNext()
+FNDA:7,System.Void AspNetCoreGeneratedDocument.Views_Productos_Index/<ExecuteAsync>d__19::MoveNext()
+DA:3,7
+DA:19,7
+DA:23,7
+DA:35,28
+DA:37,9
+DA:39,9
+DA:40,18
+DA:41,9
+DA:47,9
+DA:49,6
+DA:57,9
+DA:59,6
+DA:67,9
+BRDA:3,321,0,7
+BRDA:3,321,1,7
+BRDA:3,783,0,7
+BRDA:3,783,1,7
+BRDA:19,945,0,5
+BRDA:19,963,0,0
+BRDA:19,945,1,7
+BRDA:19,963,1,7
+BRDA:23,997,0,5
+BRDA:35,2085,1,9
+BRDA:37,1276,0,0
+BRDA:37,1276,1,9
+BRDA:39,1536,0,9
+BRDA:39,1536,1,9
+BRDA:41,1764,0,2
+BRDA:41,1764,1,9
+BRDA:47,1813,0,6
+BRDA:47,1813,1,3
+BRDA:57,1917,0,6
+BRDA:57,1917,1,3
+BRDA:35,2085,0,5
+BRDA:23,997,1,7
+LF:13
+LH:13
+BRF:22
+BRH:20
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Productos/Nuevo.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Productos_Nuevo/<ExecuteAsync>d__16::MoveNext()
+FNDA:46,System.Void AspNetCoreGeneratedDocument.Views_Productos_Nuevo/<ExecuteAsync>d__16::MoveNext()
+DA:3,46
+BRDA:3,302,0,46
+BRDA:3,302,1,46
+BRDA:3,764,0,46
+BRDA:3,764,1,46
+LF:1
+LH:1
+BRF:4
+BRH:4
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Reportes/Historial.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Reportes_Historial/<ExecuteAsync>d__25::MoveNext()
+FNDA:14,System.Void AspNetCoreGeneratedDocument.Views_Reportes_Historial/<ExecuteAsync>d__25::MoveNext()
+DA:3,14
+DA:41,14
+DA:43,9
+DA:55,50
+DA:57,18
+DA:58,18
+DA:60,18
+DA:61,36
+DA:63,18
+DA:65,18
+BRDA:3,313,0,14
+BRDA:3,313,1,14
+BRDA:3,688,0,14
+BRDA:3,688,1,14
+BRDA:3,1153,0,14
+BRDA:3,1153,1,14
+BRDA:41,1315,0,9
+BRDA:43,1336,0,2
+BRDA:43,1336,1,7
+BRDA:55,2330,1,18
+BRDA:58,1802,0,0
+BRDA:58,1802,1,18
+BRDA:60,2062,0,18
+BRDA:60,2062,1,18
+BRDA:55,2330,0,7
+BRDA:41,1315,1,14
+LF:10
+LH:10
+BRF:16
+BRH:15
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Reportes/Index.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Reportes_Index/<ExecuteAsync>d__22::MoveNext()
+FNDA:8,System.Void AspNetCoreGeneratedDocument.Views_Reportes_Index/<ExecuteAsync>d__22::MoveNext()
+DA:3,8
+DA:31,8
+DA:33,5
+DA:45,20
+DA:47,6
+DA:49,6
+DA:50,12
+DA:51,6
+DA:57,6
+DA:59,5
+DA:67,6
+DA:69,5
+DA:77,6
+BRDA:3,313,0,8
+BRDA:3,313,1,8
+BRDA:3,688,0,8
+BRDA:3,688,1,8
+BRDA:3,1153,0,8
+BRDA:3,1153,1,8
+BRDA:31,1315,0,5
+BRDA:33,1336,0,1
+BRDA:33,1336,1,4
+BRDA:45,2479,1,6
+BRDA:47,1670,0,0
+BRDA:47,1670,1,6
+BRDA:49,1930,0,6
+BRDA:49,1930,1,6
+BRDA:51,2158,0,1
+BRDA:51,2158,1,6
+BRDA:57,2207,0,5
+BRDA:57,2207,1,1
+BRDA:67,2311,0,5
+BRDA:67,2311,1,1
+BRDA:45,2479,0,4
+BRDA:31,1315,1,8
+LF:13
+LH:13
+BRF:22
+BRH:21
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Reportes/Reposicion.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Reportes_Reposicion/<ExecuteAsync>d__22::MoveNext()
+FNDA:4,System.Void AspNetCoreGeneratedDocument.Views_Reportes_Reposicion/<ExecuteAsync>d__22::MoveNext()
+DA:3,4
+DA:31,4
+BRDA:3,313,0,4
+BRDA:3,313,1,4
+BRDA:3,688,0,4
+BRDA:3,688,1,4
+BRDA:3,1153,0,4
+BRDA:3,1153,1,4
+BRDA:31,1315,0,3
+BRDA:31,1632,0,0
+BRDA:31,1632,1,3
+BRDA:31,1315,1,4
+LF:2
+LH:2
+BRF:10
+BRH:9
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Reposicion/Index.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Reposicion_Index/<ExecuteAsync>d__11::MoveNext()
+FNDA:15,System.Void AspNetCoreGeneratedDocument.Views_Reposicion_Index/<ExecuteAsync>d__11::MoveNext()
+DA:3,15
+BRDA:3,339,0,15
+BRDA:3,339,1,15
+BRDA:3,778,0,0
+BRDA:3,778,1,15
+LF:1
+LH:1
+BRF:4
+BRH:3
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Reposicion/Minimo.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Reposicion_Minimo/<ExecuteAsync>d__27::MoveNext()
+FNDA:15,System.Void AspNetCoreGeneratedDocument.Views_Reposicion_Minimo/<ExecuteAsync>d__27::MoveNext()
+DA:3,15
+DA:5,15
+DA:7,45
+DA:9,15
+BRDA:3,237,0,0
+BRDA:3,237,1,15
+BRDA:5,494,0,15
+BRDA:5,494,1,15
+BRDA:7,903,0,0
+BRDA:7,903,1,15
+BRDA:9,1205,0,15
+BRDA:9,1205,1,15
+LF:4
+LH:4
+BRF:8
+BRH:6
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Shared/_Layout.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Shared__Layout/<ExecuteAsync>d__24::MoveNext()
+FNDA:209,System.Void AspNetCoreGeneratedDocument.Views_Shared__Layout/<ExecuteAsync>d__24::MoveNext()
+DA:3,209
+DA:4,209
+DA:5,209
+BRDA:3,87,0,209
+BRDA:3,107,0,209
+BRDA:3,87,1,209
+BRDA:3,107,1,209
+BRDA:5,251,0,175
+BRDA:5,265,0,0
+BRDA:5,265,1,175
+BRDA:5,251,1,34
+BRDA:5,490,0,209
+BRDA:5,490,1,209
+BRDA:5,831,0,209
+BRDA:5,831,1,209
+LF:3
+LH:3
+BRF:12
+BRH:11
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/Shared/_ListaReposicion.cshtml
+FN:2,System.Void AspNetCoreGeneratedDocument.Views_Shared__ListaReposicion/<ExecuteAsync>d__10::MoveNext()
+FNDA:18,System.Void AspNetCoreGeneratedDocument.Views_Shared__ListaReposicion/<ExecuteAsync>d__10::MoveNext()
+DA:3,18
+DA:20,44
+DA:22,12
+DA:24,12
+DA:25,24
+DA:27,12
+DA:28,12
+DA:29,12
+DA:31,12
+DA:37,18
+DA:47,12
+DA:49,3
+DA:51,3
+DA:52,6
+DA:54,3
+DA:55,3
+DA:57,3
+BRDA:3,22,0,18
+BRDA:3,54,0,8
+BRDA:3,54,1,10
+BRDA:20,1097,1,12
+BRDA:22,387,0,0
+BRDA:22,387,1,12
+BRDA:24,644,0,12
+BRDA:24,644,1,12
+BRDA:20,1097,0,10
+BRDA:37,1174,0,3
+BRDA:3,22,1,3
+BRDA:47,2603,1,3
+BRDA:49,1505,0,0
+BRDA:49,1505,1,3
+BRDA:51,1765,0,3
+BRDA:51,1765,1,3
+BRDA:54,2179,0,0
+BRDA:54,2179,1,3
+BRDA:55,2439,0,3
+BRDA:55,2439,1,3
+BRDA:47,2603,0,3
+BRDA:37,1174,1,18
+LF:17
+LH:17
+BRF:22
+BRH:19
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Views/_ViewStart.cshtml
+FN:1,System.Void AspNetCoreGeneratedDocument.Views__ViewStart/<ExecuteAsync>d__0::MoveNext()
+FNDA:209,System.Void AspNetCoreGeneratedDocument.Views__ViewStart/<ExecuteAsync>d__0::MoveNext()
+DA:2,209
+LF:1
+LH:1
+BRF:0
+BRH:0
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Seguridad/CabecerasSeguridad.cs
+FN:4,System.Void PulpeStock.Web.Seguridad.CabecerasSeguridad::.ctor(Microsoft.AspNetCore.Http.RequestDelegate,Microsoft.AspNetCore.Hosting.IWebHostEnvironment)
+FNDA:80,System.Void PulpeStock.Web.Seguridad.CabecerasSeguridad::.ctor(Microsoft.AspNetCore.Http.RequestDelegate,Microsoft.AspNetCore.Hosting.IWebHostEnvironment)
+DA:5,80
+FN:8,System.Void PulpeStock.Web.Seguridad.CabecerasSeguridad/<InvokeAsync>d__3::MoveNext()
+FNDA:313,System.Void PulpeStock.Web.Seguridad.CabecerasSeguridad/<InvokeAsync>d__3::MoveNext()
+DA:9,313
+DA:10,313
+DA:11,313
+DA:12,313
+DA:13,313
+DA:14,313
+DA:15,313
+DA:16,313
+DA:17,313
+DA:18,313
+DA:19,313
+DA:20,313
+DA:21,313
+DA:22,313
+DA:23,313
+DA:24,313
+DA:25,313
+DA:26,313
+DA:27,313
+DA:28,313
+DA:29,313
+DA:30,313
+DA:31,313
+DA:32,313
+DA:33,313
+LF:26
+LH:26
+BRF:0
+BRH:0
+FNF:2
+FNH:2
+end_of_record
+SF:src/PulpeStock.Web/Seguridad/ConfiguracionAcceso.cs
+FN:12,Microsoft.Extensions.DependencyInjection.IServiceCollection PulpeStock.Web.Seguridad.ConfiguracionAcceso::AgregarAcceso(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.AspNetCore.Hosting.IWebHostEnvironment)
+FNDA:80,Microsoft.Extensions.DependencyInjection.IServiceCollection PulpeStock.Web.Seguridad.ConfiguracionAcceso::AgregarAcceso(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.AspNetCore.Hosting.IWebHostEnvironment)
+DA:13,80
+DA:14,80
+DA:15,80
+DA:16,80
+DA:17,80
+DA:18,80
+DA:19,80
+DA:21,80
+DA:22,80
+DA:23,80
+DA:24,80
+DA:25,80
+DA:26,80
+DA:27,80
+DA:28,80
+DA:29,80
+DA:30,80
+DA:31,80
+DA:32,80
+DA:34,80
+DA:35,80
+DA:36,80
+DA:37,80
+DA:38,80
+DA:39,80
+DA:40,80
+DA:41,80
+DA:42,80
+DA:43,80
+DA:44,80
+DA:45,80
+DA:46,80
+DA:47,80
+DA:48,80
+DA:49,80
+DA:50,80
+DA:51,80
+FN:86,System.Void PulpeStock.Web.Seguridad.ConfiguracionAcceso::Comprobar(Microsoft.AspNetCore.Identity.IdentityResult)
+FNDA:57,System.Void PulpeStock.Web.Seguridad.ConfiguracionAcceso::Comprobar(Microsoft.AspNetCore.Identity.IdentityResult)
+DA:87,57
+DA:89,0
+DA:90,0
+DA:92,57
+BRDA:87,6,0,0
+BRDA:87,6,1,57
+FN:55,System.Void PulpeStock.Web.Seguridad.ConfiguracionAcceso/<PrepararUsuarioInicialAsync>d__2::MoveNext()
+FNDA:80,System.Void PulpeStock.Web.Seguridad.ConfiguracionAcceso/<PrepararUsuarioInicialAsync>d__2::MoveNext()
+DA:56,80
+DA:57,80
+DA:58,80
+DA:60,61
+DA:63,19
+DA:65,0
+DA:68,19
+DA:69,19
+DA:71,0
+DA:74,19
+DA:75,19
+DA:77,19
+DA:80,19
+DA:81,19
+DA:82,19
+DA:83,80
+BRDA:56,51,0,61
+BRDA:56,51,1,19
+BRDA:58,100,0,61
+BRDA:58,113,0,61
+BRDA:58,100,1,19
+BRDA:58,113,1,19
+BRDA:63,131,0,19
+BRDA:63,131,1,0
+BRDA:63,144,0,0
+BRDA:63,144,1,19
+BRDA:69,280,0,0
+BRDA:69,280,1,19
+BRDA:75,412,0,19
+BRDA:75,412,1,19
+LF:57
+LH:53
+BRF:16
+BRH:12
+FNF:3
+FNH:3
+end_of_record
+SF:src/PulpeStock.Web/Reportes/ArchivoCsv.cs
+FN:8,System.Byte[] PulpeStock.Web.Reportes.ArchivoCsv::Crear(System.String[],System.Collections.Generic.IEnumerable`1<System.String[]>)
+FNDA:17,System.Byte[] PulpeStock.Web.Reportes.ArchivoCsv::Crear(System.String[],System.Collections.Generic.IEnumerable`1<System.String[]>)
+DA:9,17
+DA:10,17
+DA:11,68
+DA:13,17
+DA:16,17
+BRDA:11,132,1,17
+BRDA:11,132,0,17
+FN:20,System.String PulpeStock.Web.Reportes.ArchivoCsv::Escapar(System.String)
+FNDA:139,System.String PulpeStock.Web.Reportes.ArchivoCsv::Escapar(System.String)
+DA:21,139
+DA:22,139
+DA:23,139
+DA:25,6
+DA:28,139
+BRDA:21,2,0,6
+BRDA:21,2,1,133
+BRDA:23,25,0,133
+BRDA:23,44,0,6
+BRDA:23,25,1,6
+BRDA:23,44,1,127
+LF:10
+LH:10
+BRF:8
+BRH:8
+FNF:2
+FNH:2
+end_of_record
+SF:src/PulpeStock.Web/Reportes/ConsultaReposicion.cs
+FN:11,System.Void PulpeStock.Web.Reportes.ConsultaReposicion/<Obtener>d__0::MoveNext()
+FNDA:21,System.Void PulpeStock.Web.Reportes.ConsultaReposicion/<Obtener>d__0::MoveNext()
+DA:12,21
+DA:13,21
+DA:14,21
+DA:16,2
+DA:19,21
+DA:20,21
+DA:21,21
+DA:22,21
+DA:23,21
+DA:24,21
+DA:25,21
+DA:26,21
+DA:27,21
+DA:28,21
+DA:29,21
+DA:31,21
+DA:32,21
+DA:33,21
+DA:34,21
+BRDA:14,176,0,2
+BRDA:14,176,1,21
+LF:19
+LH:19
+BRF:2
+BRH:2
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Reportes/ReportesCsv.cs
+FN:9,System.Byte[] PulpeStock.Web.Reportes.ReportesCsv::Inventario(System.Collections.Generic.IEnumerable`1<PulpeStock.Web.Models.FilaProducto>)
+FNDA:5,System.Byte[] PulpeStock.Web.Reportes.ReportesCsv::Inventario(System.Collections.Generic.IEnumerable`1<PulpeStock.Web.Models.FilaProducto>)
+DA:10,5
+DA:11,5
+DA:12,5
+DA:13,5
+DA:14,5
+DA:15,5
+DA:16,5
+DA:18,5
+DA:19,5
+FN:23,System.Byte[] PulpeStock.Web.Reportes.ReportesCsv::Historial(System.Collections.Generic.IEnumerable`1<PulpeStock.Web.Models.FilaHistorial>)
+FNDA:2,System.Byte[] PulpeStock.Web.Reportes.ReportesCsv::Historial(System.Collections.Generic.IEnumerable`1<PulpeStock.Web.Models.FilaHistorial>)
+DA:24,2
+DA:25,2
+DA:26,2
+DA:27,2
+DA:28,2
+DA:30,2
+DA:31,2
+FN:35,System.Byte[] PulpeStock.Web.Reportes.ReportesCsv::Reposicion(PulpeStock.Web.Models.ListaReposicion)
+FNDA:3,System.Byte[] PulpeStock.Web.Reportes.ReportesCsv::Reposicion(PulpeStock.Web.Models.ListaReposicion)
+DA:36,3
+DA:37,3
+DA:38,3
+DA:39,3
+DA:40,3
+DA:41,3
+DA:42,3
+DA:43,3
+DA:44,3
+DA:46,3
+DA:47,3
+LF:27
+LH:27
+BRF:0
+BRH:0
+FNF:3
+FNH:3
+end_of_record
+SF:src/PulpeStock.Web/Models/FechaConteo.cs
+FN:10,System.String PulpeStock.Web.Models.FechaConteo::EnHoraLocal(System.DateTime)
+FNDA:74,System.String PulpeStock.Web.Models.FechaConteo::EnHoraLocal(System.DateTime)
+DA:11,74
+DA:12,74
+FN:15,System.String PulpeStock.Web.Models.FechaConteo::EnIsoUtc(System.DateTime)
+FNDA:67,System.String PulpeStock.Web.Models.FechaConteo::EnIsoUtc(System.DateTime)
+DA:16,67
+FN:18,System.DateTime PulpeStock.Web.Models.FechaConteo::InicioDelDiaUtc(System.DateOnly)
+FNDA:8,System.DateTime PulpeStock.Web.Models.FechaConteo::InicioDelDiaUtc(System.DateOnly)
+DA:19,8
+FN:6,System.Void PulpeStock.Web.Models.FechaConteo::.cctor()
+FNDA:1,System.Void PulpeStock.Web.Models.FechaConteo::.cctor()
+DA:7,1
+LF:5
+LH:5
+BRF:0
+BRH:0
+FNF:4
+FNH:4
+end_of_record
+SF:src/PulpeStock.Web/Models/ListaReposicion.cs
+FN:2,System.Void PulpeStock.Web.Models.FilaReposicion::.ctor(System.Int32,System.String,System.String,System.String,System.Int32,System.Nullable`1<System.Int32>,System.Nullable`1<System.DateTime>)
+FNDA:27,System.Void PulpeStock.Web.Models.FilaReposicion::.ctor(System.Int32,System.String,System.String,System.String,System.Int32,System.Nullable`1<System.Int32>,System.Nullable`1<System.DateTime>)
+DA:3,27
+DA:4,27
+DA:5,27
+FN:6,System.Void PulpeStock.Web.Models.ListaReposicion::.ctor(System.Collections.Generic.IReadOnlyList`1<PulpeStock.Web.Models.FilaReposicion>,System.Collections.Generic.IReadOnlyList`1<PulpeStock.Web.Models.FilaReposicion>)
+FNDA:28,System.Void PulpeStock.Web.Models.ListaReposicion::.ctor(System.Collections.Generic.IReadOnlyList`1<PulpeStock.Web.Models.FilaReposicion>,System.Collections.Generic.IReadOnlyList`1<PulpeStock.Web.Models.FilaReposicion>)
+DA:7,28
+DA:8,28
+LF:5
+LH:5
+BRF:0
+BRH:0
+FNF:2
+FNH:2
+end_of_record
+SF:src/PulpeStock.Web/Models/RegistroConteo.cs
+FN:18,System.Boolean PulpeStock.Web.Models.RegistroConteo/<ValidarPaquetes>d__12::MoveNext()
+FNDA:54,System.Boolean PulpeStock.Web.Models.RegistroConteo/<ValidarPaquetes>d__12::MoveNext()
+DA:19,54
+DA:21,7
+DA:22,7
+DA:24,3
+DA:26,4
+DA:28,1
+DA:31,20
+BRDA:19,344,1,7
+BRDA:22,85,0,6
+BRDA:22,101,0,3
+BRDA:22,85,1,4
+BRDA:22,101,1,4
+BRDA:26,205,0,1
+BRDA:26,221,0,1
+BRDA:26,205,1,3
+BRDA:26,221,1,0
+BRDA:19,344,0,20
+LF:7
+LH:7
+BRF:10
+BRH:9
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Models/Reportes.cs
+FN:51,System.Void PulpeStock.Web.Models.FilaHistorial::.ctor(System.Int32,System.Int32,System.String,System.String,System.String,System.Int32,System.DateTime)
+FNDA:20,System.Void PulpeStock.Web.Models.FilaHistorial::.ctor(System.Int32,System.Int32,System.String,System.String,System.String,System.Int32,System.DateTime)
+DA:52,20
+DA:53,20
+DA:54,20
+LF:3
+LH:3
+BRF:0
+BRH:0
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Models/VistasInventario.cs
+FN:4,System.Void PulpeStock.Web.Models.FilaProducto::.ctor(System.Int32,System.String,System.String,System.String,System.Nullable`1<System.Int32>,System.Nullable`1<System.DateTime>,System.Boolean)
+FNDA:19,System.Void PulpeStock.Web.Models.FilaProducto::.ctor(System.Int32,System.String,System.String,System.String,System.Nullable`1<System.Int32>,System.Nullable`1<System.DateTime>,System.Boolean)
+DA:5,19
+DA:6,19
+LF:2
+LH:2
+BRF:0
+BRH:0
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Inventario/ConteoInventario.cs
+FN:32,System.Collections.Generic.IReadOnlyList`1<PulpeStock.Web.Inventario.PaqueteContado> PulpeStock.Web.Inventario.ConteoInventario::get_Paquetes()
+FNDA:19,System.Collections.Generic.IReadOnlyList`1<PulpeStock.Web.Inventario.PaqueteContado> PulpeStock.Web.Inventario.ConteoInventario::get_Paquetes()
+DA:33,19
+FN:4,System.Void PulpeStock.Web.Inventario.ConteoInventario::.ctor()
+FNDA:146,System.Void PulpeStock.Web.Inventario.ConteoInventario::.ctor()
+DA:5,146
+DA:7,40
+FN:8,System.Void PulpeStock.Web.Inventario.ConteoInventario::.ctor(System.Int32,System.Int32,System.Collections.Generic.IEnumerable`1<PulpeStock.Web.Inventario.PaqueteContado>,System.DateTime)
+FNDA:126,System.Void PulpeStock.Web.Inventario.ConteoInventario::.ctor(System.Int32,System.Int32,System.Collections.Generic.IEnumerable`1<PulpeStock.Web.Inventario.PaqueteContado>,System.DateTime)
+DA:9,126
+DA:10,126
+DA:12,126
+DA:14,125
+DA:15,125
+DA:16,125
+DA:17,125
+DA:19,125
+DA:20,265
+DA:22,8
+DA:25,124
+DA:26,124
+BRDA:20,103,1,8
+BRDA:20,103,0,124
+LF:15
+LH:15
+BRF:2
+BRH:2
+FNF:3
+FNH:3
+end_of_record
+SF:src/PulpeStock.Web/Inventario/PaqueteContado.cs
+FN:18,System.Int64 PulpeStock.Web.Inventario.PaqueteContado::get_TotalUnidades()
+FNDA:8,System.Int64 PulpeStock.Web.Inventario.PaqueteContado::get_TotalUnidades()
+DA:19,8
+FN:4,System.Void PulpeStock.Web.Inventario.PaqueteContado::.ctor()
+FNDA:26,System.Void PulpeStock.Web.Inventario.PaqueteContado::.ctor()
+DA:5,26
+FN:6,System.Void PulpeStock.Web.Inventario.PaqueteContado::.ctor(System.Int32,System.Int32)
+FNDA:11,System.Void PulpeStock.Web.Inventario.PaqueteContado::.ctor(System.Int32,System.Int32)
+DA:7,11
+DA:9,11
+DA:10,9
+DA:12,8
+DA:13,8
+DA:14,8
+LF:8
+LH:8
+BRF:0
+BRH:0
+FNF:3
+FNH:3
+end_of_record
+SF:src/PulpeStock.Web/Inventario/Producto.cs
+FN:13,System.Void PulpeStock.Web.Inventario.Producto::ActualizarDatos(System.String,System.String,System.String,System.String)
+FNDA:108,System.Void PulpeStock.Web.Inventario.Producto::ActualizarDatos(System.String,System.String,System.String,System.String)
+DA:14,108
+DA:15,108
+DA:16,108
+DA:17,108
+DA:18,108
+BRDA:17,44,0,7
+BRDA:17,44,1,101
+FN:28,System.Void PulpeStock.Web.Inventario.Producto::EstablecerEstado(System.Boolean)
+FNDA:7,System.Void PulpeStock.Web.Inventario.Producto::EstablecerEstado(System.Boolean)
+DA:29,7
+FN:32,System.Void PulpeStock.Web.Inventario.Producto::ConfigurarMinimo(System.Nullable`1<System.Int32>)
+FNDA:17,System.Void PulpeStock.Web.Inventario.Producto::ConfigurarMinimo(System.Nullable`1<System.Int32>)
+DA:33,17
+DA:35,16
+DA:38,16
+DA:39,16
+BRDA:33,7,0,16
+BRDA:33,7,1,1
+FN:4,System.Void PulpeStock.Web.Inventario.Producto::.ctor()
+FNDA:280,System.Void PulpeStock.Web.Inventario.Producto::.ctor()
+DA:5,280
+FN:6,System.Void PulpeStock.Web.Inventario.Producto::.ctor(System.String,System.String,System.String,System.String)
+FNDA:103,System.Void PulpeStock.Web.Inventario.Producto::.ctor(System.String,System.String,System.String,System.String)
+DA:7,103
+DA:9,103
+DA:10,103
+LF:14
+LH:14
+BRF:4
+BRH:4
+FNF:5
+FNH:5
+end_of_record
+SF:src/PulpeStock.Web/Datos/ConsultaInventario.cs
+FN:8,System.Linq.IQueryable`1<PulpeStock.Web.Models.FilaProducto> PulpeStock.Web.Datos.ConsultaInventario::ConUltimoConteo(System.Linq.IQueryable`1<PulpeStock.Web.Inventario.Producto>)
+FNDA:15,System.Linq.IQueryable`1<PulpeStock.Web.Models.FilaProducto> PulpeStock.Web.Datos.ConsultaInventario::ConUltimoConteo(System.Linq.IQueryable`1<PulpeStock.Web.Inventario.Producto>)
+DA:9,15
+DA:10,15
+DA:11,15
+DA:12,15
+DA:13,15
+DA:14,15
+LF:6
+LH:6
+BRF:0
+BRH:0
+FNF:1
+FNH:1
+end_of_record
+SF:src/PulpeStock.Web/Datos/DatosDemostracion.cs
+FN:9,System.Void PulpeStock.Web.Datos.DatosDemostracion/<AgregarSiEstaVacioAsync>d__0::MoveNext()
+FNDA:0,System.Void PulpeStock.Web.Datos.DatosDemostracion/<AgregarSiEstaVacioAsync>d__0::MoveNext()
+DA:10,0
+DA:11,0
+DA:12,0
+DA:13,0
+DA:14,0
+DA:15,0
+DA:16,0
+DA:17,0
+DA:18,0
+DA:19,0
+DA:20,0
+DA:21,0
+DA:22,0
+DA:23,0
+BRDA:10,138,0,0
+BRDA:10,138,1,0
+LF:14
+LH:0
+BRF:2
+BRH:0
+FNF:1
+FNH:0
+end_of_record
+SF:src/PulpeStock.Web/Datos/EsquemaSqlite.cs
+FN:53,System.Byte[] PulpeStock.Web.Datos.EsquemaSqlite::Serializar(PulpeStock.Web.Datos.ExportacionEsquema)
+FNDA:2,System.Byte[] PulpeStock.Web.Datos.EsquemaSqlite::Serializar(PulpeStock.Web.Datos.ExportacionEsquema)
+DA:54,2
+FN:104,System.String PulpeStock.Web.Datos.EsquemaSqlite::Citar(System.String)
+FNDA:41,System.String PulpeStock.Web.Datos.EsquemaSqlite::Citar(System.String)
+DA:105,41
+FN:9,System.Void PulpeStock.Web.Datos.EsquemaSqlite::.cctor()
+FNDA:1,System.Void PulpeStock.Web.Datos.EsquemaSqlite::.cctor()
+DA:10,1
+DA:11,1
+DA:12,1
+DA:13,1
+DA:14,1
+FN:18,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<ExportarAsync>d__1::MoveNext()
+FNDA:5,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<ExportarAsync>d__1::MoveNext()
+DA:19,5
+DA:20,5
+DA:21,6
+DA:25,5
+DA:26,5
+DA:27,5
+DA:28,5
+DA:29,5
+DA:30,5
+DA:31,5
+DA:32,5
+DA:33,5
+DA:34,92
+DA:36,41
+DA:37,41
+DA:38,41
+DA:39,41
+DA:40,41
+DA:41,41
+DA:42,41
+DA:43,41
+DA:44,41
+DA:45,41
+DA:46,5
+DA:47,0
+DA:50,6
+DA:52,5
+BRDA:21,105,0,1
+BRDA:21,105,1,5
+BRDA:21,228,0,5
+BRDA:21,228,1,5
+BRDA:25,278,0,5
+BRDA:25,278,1,5
+BRDA:34,1331,1,41
+BRDA:34,1331,0,5
+BRDA:50,1670,0,1
+BRDA:50,1670,1,5
+FN:71,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<LeerColumnas>d__4::MoveNext()
+FNDA:41,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<LeerColumnas>d__4::MoveNext()
+DA:72,41
+DA:73,41
+DA:74,41
+DA:75,41
+DA:76,41
+DA:77,41
+DA:78,255
+DA:80,214
+DA:81,214
+DA:82,214
+DA:84,41
+DA:85,41
+BRDA:78,464,1,214
+BRDA:81,325,0,157
+BRDA:81,325,1,57
+BRDA:78,464,0,41
+FN:58,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<LeerNombres>d__3::MoveNext()
+FNDA:46,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<LeerNombres>d__3::MoveNext()
+DA:59,46
+DA:60,46
+DA:61,46
+DA:62,87
+DA:63,46
+DA:64,46
+DA:65,248
+DA:66,46
+DA:67,46
+BRDA:62,108,0,41
+BRDA:62,108,1,46
+BRDA:65,412,1,101
+BRDA:65,412,0,46
+FN:89,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<LeerRelaciones>d__5::MoveNext()
+FNDA:41,System.Void PulpeStock.Web.Datos.EsquemaSqlite/<LeerRelaciones>d__5::MoveNext()
+DA:90,41
+DA:91,41
+DA:92,41
+DA:93,41
+DA:94,41
+DA:95,41
+DA:96,73
+DA:98,32
+DA:100,41
+DA:101,41
+DA:102,41
+DA:103,41
+BRDA:96,447,1,32
+BRDA:96,447,0,41
+LF:67
+LH:66
+BRF:20
+BRH:20
+FNF:7
+FNH:7
+end_of_record
+SF:src/PulpeStock.Web/Datos/FabricaDisenoInventario.cs
+FN:7,PulpeStock.Web.Datos.InventarioDbContext PulpeStock.Web.Datos.FabricaDisenoInventario::CreateDbContext(System.String[])
+FNDA:0,PulpeStock.Web.Datos.InventarioDbContext PulpeStock.Web.Datos.FabricaDisenoInventario::CreateDbContext(System.String[])
+DA:8,0
+DA:9,0
+DA:10,0
+LF:3
+LH:0
+BRF:0
+BRH:0
+FNF:1
+FNH:0
+end_of_record
+SF:src/PulpeStock.Web/Datos/InventarioDbContext.cs
+FN:10,Microsoft.EntityFrameworkCore.DbSet`1<PulpeStock.Web.Inventario.Producto> PulpeStock.Web.Datos.InventarioDbContext::get_Productos()
+FNDA:292,Microsoft.EntityFrameworkCore.DbSet`1<PulpeStock.Web.Inventario.Producto> PulpeStock.Web.Datos.InventarioDbContext::get_Productos()
+DA:11,292
+FN:11,Microsoft.EntityFrameworkCore.DbSet`1<PulpeStock.Web.Inventario.ConteoInventario> PulpeStock.Web.Datos.InventarioDbContext::get_Conteos()
+FNDA:80,Microsoft.EntityFrameworkCore.DbSet`1<PulpeStock.Web.Inventario.ConteoInventario> PulpeStock.Web.Datos.InventarioDbContext::get_Conteos()
+DA:12,80
+FN:15,System.Void PulpeStock.Web.Datos.InventarioDbContext::OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)
+FNDA:2,System.Void PulpeStock.Web.Datos.InventarioDbContext::OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)
+DA:16,2
+DA:17,2
+DA:18,2
+DA:19,2
+DA:20,2
+DA:21,2
+DA:22,2
+DA:23,2
+DA:24,2
+DA:26,2
+DA:27,2
+DA:28,2
+DA:29,2
+DA:30,2
+DA:31,2
+DA:32,2
+DA:33,2
+DA:34,2
+FN:8,System.Void PulpeStock.Web.Datos.InventarioDbContext::.ctor(Microsoft.EntityFrameworkCore.DbContextOptions`1<PulpeStock.Web.Datos.InventarioDbContext>)
+FNDA:424,System.Void PulpeStock.Web.Datos.InventarioDbContext::.ctor(Microsoft.EntityFrameworkCore.DbContextOptions`1<PulpeStock.Web.Datos.InventarioDbContext>)
+DA:9,424
+LF:21
+LH:21
+BRF:0
+BRH:0
+FNF:4
+FNH:4
+end_of_record
+SF:src/PulpeStock.Web/Controllers/AccesoController.cs
+FN:13,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Login()
+FNDA:11,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Login()
+DA:14,11
+DA:15,11
+BRDA:14,12,0,0
+BRDA:14,12,1,11
+BRDA:14,23,0,11
+BRDA:14,23,1,0
+FN:52,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Denegado()
+FNDA:0,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.AccesoController::Denegado()
+DA:53,0
+DA:54,0
+FN:10,System.Void PulpeStock.Web.Controllers.AccesoController::.ctor(Microsoft.AspNetCore.Identity.SignInManager`1<Microsoft.AspNetCore.Identity.IdentityUser>)
+FNDA:23,System.Void PulpeStock.Web.Controllers.AccesoController::.ctor(Microsoft.AspNetCore.Identity.SignInManager`1<Microsoft.AspNetCore.Identity.IdentityUser>)
+DA:11,23
+FN:21,System.Void PulpeStock.Web.Controllers.AccesoController/<Login>d__3::MoveNext()
+FNDA:11,System.Void PulpeStock.Web.Controllers.AccesoController/<Login>d__3::MoveNext()
+DA:22,11
+DA:24,0
+DA:25,0
+DA:26,0
+DA:29,11
+DA:30,11
+DA:31,11
+DA:33,4
+DA:36,7
+DA:37,7
+DA:38,7
+DA:39,7
+DA:40,11
+BRDA:22,31,0,0
+BRDA:22,31,1,11
+BRDA:31,223,0,4
+BRDA:33,242,0,4
+BRDA:33,242,1,0
+BRDA:31,223,1,7
+FN:45,System.Void PulpeStock.Web.Controllers.AccesoController/<Salir>d__4::MoveNext()
+FNDA:1,System.Void PulpeStock.Web.Controllers.AccesoController/<Salir>d__4::MoveNext()
+DA:46,1
+DA:47,1
+DA:48,1
+LF:21
+LH:16
+BRF:10
+BRH:6
+FNF:5
+FNH:4
+end_of_record
+SF:src/PulpeStock.Web/Controllers/InicioController.cs
+FN:10,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Index()
+FNDA:3,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Index()
+DA:11,3
+FN:15,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Estado(System.Int32)
+FNDA:15,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.InicioController::Estado(System.Int32)
+DA:16,15
+DA:17,15
+DA:18,15
+BRDA:16,12,0,15
+BRDA:16,12,1,0
+BRDA:16,20,0,0
+BRDA:16,20,1,15
+FN:24,System.Void PulpeStock.Web.Controllers.InicioController/<Health>d__2::MoveNext()
+FNDA:1,System.Void PulpeStock.Web.Controllers.InicioController/<Health>d__2::MoveNext()
+DA:25,1
+DA:26,1
+DA:27,1
+DA:28,1
+DA:29,1
+DA:30,1
+DA:31,1
+DA:32,1
+BRDA:26,134,0,0
+BRDA:26,134,1,1
+BRDA:26,149,0,0
+BRDA:26,149,1,1
+LF:12
+LH:12
+BRF:8
+BRH:4
+FNF:3
+FNH:3
+end_of_record
+SF:src/PulpeStock.Web/Controllers/PortalController.cs
+FN:10,System.Void PulpeStock.Web.Controllers.PortalController::.ctor(PulpeStock.Web.Datos.InventarioDbContext,System.TimeProvider)
+FNDA:2,System.Void PulpeStock.Web.Controllers.PortalController::.ctor(PulpeStock.Web.Datos.InventarioDbContext,System.TimeProvider)
+DA:11,2
+FN:23,System.Void PulpeStock.Web.Controllers.PortalController/<ExportarEsquema>d__4::MoveNext()
+FNDA:1,System.Void PulpeStock.Web.Controllers.PortalController/<ExportarEsquema>d__4::MoveNext()
+DA:24,1
+DA:25,1
+DA:26,1
+FN:15,System.Void PulpeStock.Web.Controllers.PortalController/<Index>d__3::MoveNext()
+FNDA:1,System.Void PulpeStock.Web.Controllers.PortalController/<Index>d__3::MoveNext()
+DA:16,1
+DA:17,1
+DA:18,1
+DA:19,1
+LF:8
+LH:8
+BRF:0
+BRH:0
+FNF:3
+FNH:3
+end_of_record
+SF:src/PulpeStock.Web/Controllers/ProductosController.cs
+FN:39,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.ProductosController::Nuevo()
+FNDA:43,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.ProductosController::Nuevo()
+DA:40,43
+FN:103,System.Threading.Tasks.Task`1<Microsoft.AspNetCore.Mvc.IActionResult> PulpeStock.Web.Controllers.ProductosController::Desactivar(System.Int32,System.Threading.CancellationToken)
+FNDA:4,System.Threading.Tasks.Task`1<Microsoft.AspNetCore.Mvc.IActionResult> PulpeStock.Web.Controllers.ProductosController::Desactivar(System.Int32,System.Threading.CancellationToken)
+DA:104,4
+FN:107,System.Threading.Tasks.Task`1<Microsoft.AspNetCore.Mvc.IActionResult> PulpeStock.Web.Controllers.ProductosController::Reactivar(System.Int32,System.Threading.CancellationToken)
+FNDA:3,System.Threading.Tasks.Task`1<Microsoft.AspNetCore.Mvc.IActionResult> PulpeStock.Web.Controllers.ProductosController::Reactivar(System.Int32,System.Threading.CancellationToken)
+DA:108,3
+FN:197,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.ProductosController::Error()
+FNDA:0,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.ProductosController::Error()
+DA:198,0
+FN:214,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.ProductosController::MostrarProductoInactivo(PulpeStock.Web.Inventario.Producto)
+FNDA:2,Microsoft.AspNetCore.Mvc.IActionResult PulpeStock.Web.Controllers.ProductosController::MostrarProductoInactivo(PulpeStock.Web.Inventario.Producto)
+DA:215,2
+DA:216,2
+FN:219,System.Threading.Tasks.Task`1<PulpeStock.Web.Inventario.Producto> PulpeStock.Web.Controllers.ProductosController::BuscarProducto(System.Int32,System.Threading.CancellationToken)
+FNDA:73,System.Threading.Tasks.Task`1<PulpeStock.Web.Inventario.Producto> PulpeStock.Web.Controllers.ProductosController::BuscarProducto(System.Int32,System.Threading.CancellationToken)
+DA:220,73
+FN:12,System.Void PulpeStock.Web.Controllers.ProductosController::.ctor(PulpeStock.Web.Datos.InventarioDbContext,System.TimeProvider)
+FNDA:183,System.Void PulpeStock.Web.Controllers.ProductosController::.ctor(PulpeStock.Web.Datos.InventarioDbContext,System.TimeProvider)
+DA:13,183
+FN:201,System.Void PulpeStock.Web.Controllers.ProductosController/<CambiarEstado>d__14::MoveNext()
+FNDA:7,System.Void PulpeStock.Web.Controllers.ProductosController/<CambiarEstado>d__14::MoveNext()
+DA:202,7
+DA:203,7
+DA:205,2
+DA:208,5
+DA:209,5
+DA:210,5
+DA:211,7
+BRDA:203,272,0,2
+BRDA:203,272,1,5
+FN:127,System.Void PulpeStock.Web.Controllers.ProductosController/<Contar>d__11::MoveNext()
+FNDA:22,System.Void PulpeStock.Web.Controllers.ProductosController/<Contar>d__11::MoveNext()
+DA:128,22
+DA:129,22
+DA:131,0
+DA:134,22
+DA:136,1
+DA:139,21
+DA:140,22
+BRDA:129,129,0,0
+BRDA:129,129,1,22
+BRDA:134,146,0,1
+BRDA:134,146,1,21
+FN:146,System.Void PulpeStock.Web.Controllers.ProductosController/<Contar>d__12::MoveNext()
+FNDA:21,System.Void PulpeStock.Web.Controllers.ProductosController/<Contar>d__12::MoveNext()
+DA:147,21
+DA:148,21
+DA:149,21
+DA:151,0
+DA:154,21
+DA:156,1
+DA:159,20
+DA:160,48
+DA:162,4
+DA:164,20
+DA:166,4
+DA:169,16
+DA:170,16
+DA:171,16
+DA:172,16
+DA:174,16
+DA:176,1
+DA:177,1
+DA:183,15
+DA:184,15
+DA:185,0
+DA:187,0
+DA:188,0
+DA:191,15
+DA:192,15
+DA:193,15
+DA:194,15
+DA:195,21
+BRDA:149,307,0,0
+BRDA:149,307,1,21
+BRDA:154,332,0,1
+BRDA:154,332,1,20
+BRDA:160,426,1,4
+BRDA:160,426,0,20
+BRDA:164,457,0,4
+BRDA:164,457,1,16
+BRDA:174,592,0,2
+BRDA:174,597,0,1
+BRDA:174,592,1,15
+BRDA:174,597,1,15
+FN:111,System.Void PulpeStock.Web.Controllers.ProductosController/<Detalle>d__10::MoveNext()
+FNDA:14,System.Void PulpeStock.Web.Controllers.ProductosController/<Detalle>d__10::MoveNext()
+DA:112,14
+DA:113,14
+DA:115,0
+DA:118,14
+DA:119,14
+DA:120,14
+DA:122,14
+DA:123,14
+BRDA:113,179,0,0
+BRDA:113,179,1,14
+FN:63,System.Void PulpeStock.Web.Controllers.ProductosController/<Editar>d__6::MoveNext()
+FNDA:16,System.Void PulpeStock.Web.Controllers.ProductosController/<Editar>d__6::MoveNext()
+DA:64,16
+DA:65,16
+DA:67,3
+DA:70,13
+DA:71,13
+DA:72,13
+DA:73,13
+DA:74,13
+DA:75,13
+DA:76,13
+DA:77,16
+BRDA:65,129,0,3
+BRDA:65,129,1,13
+FN:81,System.Void PulpeStock.Web.Controllers.ProductosController/<Editar>d__7::MoveNext()
+FNDA:13,System.Void PulpeStock.Web.Controllers.ProductosController/<Editar>d__7::MoveNext()
+DA:82,13
+DA:83,13
+DA:85,1
+DA:88,12
+DA:90,7
+DA:93,5
+DA:94,5
+DA:96,1
+DA:99,4
+DA:100,13
+BRDA:83,272,0,1
+BRDA:83,272,1,12
+BRDA:88,297,0,7
+BRDA:88,297,1,5
+BRDA:94,471,0,1
+BRDA:94,471,1,4
+FN:225,System.Void PulpeStock.Web.Controllers.ProductosController/<GuardarProducto>d__17::MoveNext()
+FNDA:42,System.Void PulpeStock.Web.Controllers.ProductosController/<GuardarProducto>d__17::MoveNext()
+DA:226,42
+DA:227,41
+DA:229,1
+DA:231,1
+DA:232,1
+DA:234,42
+FN:17,System.Void PulpeStock.Web.Controllers.ProductosController/<Index>d__3::MoveNext()
+FNDA:7,System.Void PulpeStock.Web.Controllers.ProductosController/<Index>d__3::MoveNext()
+DA:18,7
+DA:20,2
+DA:23,5
+DA:24,5
+DA:26,4
+DA:27,4
+DA:30,5
+DA:31,5
+DA:32,5
+DA:33,5
+DA:34,5
+DA:36,5
+DA:37,7
+BRDA:18,31,0,2
+BRDA:18,31,1,5
+BRDA:24,80,0,4
+BRDA:24,80,1,5
+FN:44,System.Void PulpeStock.Web.Controllers.ProductosController/<Nuevo>d__5::MoveNext()
+FNDA:40,System.Void PulpeStock.Web.Controllers.ProductosController/<Nuevo>d__5::MoveNext()
+DA:45,40
+DA:47,3
+DA:50,37
+DA:51,37
+DA:53,37
+DA:55,0
+DA:58,37
+DA:59,40
+BRDA:45,31,0,3
+BRDA:45,31,1,37
+BRDA:53,231,0,0
+BRDA:53,231,1,37
+LF:106
+LH:98
+BRF:36
+BRH:32
+FNF:16
+FNH:15
+end_of_record
+SF:src/PulpeStock.Web/Controllers/ReportesController.cs
+FN:133,System.Void PulpeStock.Web.Controllers.ReportesController::ValidarProducto(System.Nullable`1<System.Int32>,System.Collections.Generic.IReadOnlyList`1<Microsoft.AspNetCore.Mvc.Rendering.SelectListItem>)
+FNDA:36,System.Void PulpeStock.Web.Controllers.ReportesController::ValidarProducto(System.Nullable`1<System.Int32>,System.Collections.Generic.IReadOnlyList`1<Microsoft.AspNetCore.Mvc.Rendering.SelectListItem>)
+DA:134,36
+DA:136,3
+DA:138,36
+BRDA:134,24,0,16
+BRDA:134,44,0,3
+BRDA:134,24,1,20
+BRDA:134,44,1,13
+FN:12,System.Void PulpeStock.Web.Controllers.ReportesController::.ctor(PulpeStock.Web.Datos.InventarioDbContext)
+FNDA:36,System.Void PulpeStock.Web.Controllers.ReportesController::.ctor(PulpeStock.Web.Datos.InventarioDbContext)
+DA:13,36
+FN:52,System.Void PulpeStock.Web.Controllers.ReportesController/<Historial>d__3::MoveNext()
+FNDA:16,System.Void PulpeStock.Web.Controllers.ReportesController/<Historial>d__3::MoveNext()
+DA:53,16
+DA:54,16
+DA:55,16
+DA:57,2
+DA:60,16
+DA:62,5
+DA:65,11
+DA:66,11
+DA:68,5
+DA:71,11
+DA:73,4
+DA:74,4
+DA:77,11
+DA:79,4
+DA:80,4
+DA:83,11
+DA:84,11
+DA:85,11
+DA:86,11
+DA:87,11
+DA:88,11
+DA:89,11
+DA:90,11
+DA:92,11
+DA:94,2
+DA:95,2
+DA:98,9
+DA:99,16
+BRDA:55,280,0,11
+BRDA:55,280,1,5
+BRDA:55,304,0,2
+BRDA:55,304,1,16
+BRDA:60,338,0,5
+BRDA:60,338,1,11
+BRDA:66,405,0,5
+BRDA:66,405,1,11
+BRDA:71,588,0,4
+BRDA:71,588,1,11
+BRDA:77,782,0,5
+BRDA:77,822,0,4
+BRDA:77,782,1,11
+BRDA:77,822,1,11
+BRDA:92,2039,0,2
+BRDA:92,2039,1,9
+FN:19,System.Void PulpeStock.Web.Controllers.ReportesController/<Index>d__2::MoveNext()
+FNDA:13,System.Void PulpeStock.Web.Controllers.ReportesController/<Index>d__2::MoveNext()
+DA:20,13
+DA:21,13
+DA:22,13
+DA:24,3
+DA:27,10
+DA:28,10
+DA:30,6
+DA:33,10
+DA:34,10
+DA:35,10
+DA:36,10
+DA:37,10
+DA:39,10
+DA:41,5
+DA:42,5
+DA:45,5
+DA:46,13
+BRDA:22,240,0,3
+BRDA:22,240,1,10
+BRDA:28,307,0,6
+BRDA:28,307,1,10
+BRDA:39,875,0,5
+BRDA:39,875,1,5
+FN:123,System.Void PulpeStock.Web.Controllers.ReportesController/<ObtenerOpciones>d__5::MoveNext()
+FNDA:36,System.Void PulpeStock.Web.Controllers.ReportesController/<ObtenerOpciones>d__5::MoveNext()
+DA:124,36
+DA:125,36
+DA:126,36
+DA:127,36
+DA:128,36
+DA:129,36
+DA:130,36
+FN:105,System.Void PulpeStock.Web.Controllers.ReportesController/<Reposicion>d__4::MoveNext()
+FNDA:7,System.Void PulpeStock.Web.Controllers.ReportesController/<Reposicion>d__4::MoveNext()
+DA:106,7
+DA:107,7
+DA:108,7
+DA:110,1
+DA:113,6
+DA:114,6
+DA:116,3
+DA:117,3
+DA:120,3
+DA:121,7
+BRDA:108,195,0,1
+BRDA:108,195,1,6
+BRDA:114,371,0,3
+BRDA:114,371,1,3
+LF:66
+LH:66
+BRF:30
+BRH:30
+FNF:6
+FNH:6
+end_of_record
+SF:src/PulpeStock.Web/Controllers/ReposicionController.cs
+FN:11,System.Void PulpeStock.Web.Controllers.ReposicionController::.ctor(PulpeStock.Web.Datos.InventarioDbContext)
+FNDA:40,System.Void PulpeStock.Web.Controllers.ReposicionController::.ctor(PulpeStock.Web.Datos.InventarioDbContext)
+DA:12,40
+FN:15,System.Void PulpeStock.Web.Controllers.ReposicionController/<Index>d__2::MoveNext()
+FNDA:15,System.Void PulpeStock.Web.Controllers.ReposicionController/<Index>d__2::MoveNext()
+DA:16,15
+DA:17,15
+FN:21,System.Void PulpeStock.Web.Controllers.ReposicionController/<Minimo>d__3::MoveNext()
+FNDA:13,System.Void PulpeStock.Web.Controllers.ReposicionController/<Minimo>d__3::MoveNext()
+DA:22,13
+DA:23,13
+DA:24,13
+DA:26,1
+DA:29,12
+DA:30,12
+DA:31,12
+DA:32,12
+DA:33,12
+DA:34,13
+BRDA:24,257,0,1
+BRDA:24,257,1,12
+FN:40,System.Void PulpeStock.Web.Controllers.ReposicionController/<Minimo>d__4::MoveNext()
+FNDA:12,System.Void PulpeStock.Web.Controllers.ReposicionController/<Minimo>d__4::MoveNext()
+DA:41,12
+DA:42,12
+DA:43,12
+DA:45,0
+DA:48,12
+DA:49,12
+DA:51,3
+DA:54,9
+DA:55,9
+DA:57,9
+DA:58,12
+BRDA:43,272,0,0
+BRDA:43,272,1,12
+BRDA:49,309,0,3
+BRDA:49,309,1,9
+LF:24
+LH:23
+BRF:6
+BRH:5
+FNF:4
+FNH:4
+end_of_record

@@ -1,0 +1,53 @@
+name: Análisis SonarCloud
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analisis:
+    if: ${{ vars.SONAR_PROJECT_KEY != '' && vars.SONAR_ORGANIZATION != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SONAR_PROJECT_KEY: ${{ vars.SONAR_PROJECT_KEY }}
+      SONAR_ORGANIZATION: ${{ vars.SONAR_ORGANIZATION }}
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Comprobar credencial de análisis
+        shell: bash
+        run: |
+          if [ -z "$SONAR_TOKEN" ]; then
+            echo '::error::Configurá SONAR_TOKEN como secreto del repositorio.'
+            exit 1
+          fi
+      - name: Instalar SonarScanner para .NET
+        run: dotnet tool install --global dotnet-sonarscanner --version 12.1.0
+      - name: Iniciar análisis
+        run: >-
+          dotnet sonarscanner begin
+          /k:"$SONAR_PROJECT_KEY"
+          /o:"$SONAR_ORGANIZATION"
+          /d:sonar.host.url="https://sonarcloud.io"
+          /d:sonar.token="$SONAR_TOKEN"
+          /d:sonar.scanner.scanAll=false
+          /d:sonar.exclusions="**/Datos/Migraciones/**"
+          /d:sonar.cs.opencover.reportsPaths="coverage/.resultados/**/coverage.opencover.xml"
+          /d:sonar.qualitygate.wait=true
+      - name: Compilar para el análisis
+        run: dotnet build PulpeStock.sln --configuration Release --no-incremental --disable-build-servers
+      - name: Ejecutar pruebas con cobertura
+        shell: pwsh
+        run: ./scripts/medir-cobertura.ps1 -NoBuild -NoRestore
+      - name: Publicar análisis y comprobar Quality Gate
+        run: dotnet sonarscanner end /d:sonar.token="$SONAR_TOKEN"
