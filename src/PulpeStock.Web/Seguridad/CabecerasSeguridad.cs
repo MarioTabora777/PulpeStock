@@ -4,6 +4,9 @@ namespace PulpeStock.Web.Seguridad;
 
 public sealed class CabecerasSeguridad(RequestDelegate siguiente, IWebHostEnvironment entorno)
 {
+    // El hash autoriza únicamente el bloque CSS de la presentación autocontenida.
+    private const string EstilosPresentacion = "'sha256-gfImAmDNUtCR8Z7WusJCh5vwl9OFslK088CkQCR8ex4='";
+
     public async Task InvokeAsync(HttpContext contexto)
     {
         contexto.Response.OnStarting(() =>
@@ -13,7 +16,10 @@ public sealed class CabecerasSeguridad(RequestDelegate siguiente, IWebHostEnviro
             cabeceras["X-Frame-Options"] = "DENY";
             cabeceras["Referrer-Policy"] = "strict-origin-when-cross-origin";
             cabeceras["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()";
-            cabeceras["Content-Security-Policy"] = "default-src 'self'; script-src 'self'; style-src 'self'; "
+            var estilos = contexto.Request.Path == "/presentacion.html"
+                ? $"style-src 'self' {EstilosPresentacion}; "
+                : "style-src 'self'; ";
+            cabeceras["Content-Security-Policy"] = "default-src 'self'; script-src 'self'; " + estilos
                 + "img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; "
                 + "base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
             if (!entorno.IsDevelopment())

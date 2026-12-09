@@ -1,4 +1,6 @@
 using System.Net;
+using System.Security.Cryptography;
+using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.DataProtection;
@@ -180,6 +182,29 @@ public sealed class PublicacionTests
         Assert.Equal("DENY", Assert.Single(respuesta.Headers.GetValues("X-Frame-Options")));
         Assert.Contains("frame-ancestors 'none'", Assert.Single(respuesta.Headers.GetValues("Content-Security-Policy")));
         Assert.Contains("max-age=", Assert.Single(respuesta.Headers.GetValues("Strict-Transport-Security")));
+    }
+
+    [Fact]
+    public async Task AutorizaSoloElCssDeLaPresentacionSinRelajarLasDemasPaginas()
+    {
+        using var app = new AplicacionPublica();
+        using var cliente = app.CrearCliente();
+        using var respuesta = await cliente.GetAsync("/presentacion.html");
+        Assert.Equal(HttpStatusCode.OK, respuesta.StatusCode);
+        Assert.Equal("text/html", respuesta.Content.Headers.ContentType?.MediaType);
+        var html = (await respuesta.Content.ReadAsStringAsync()).Replace("\r\n", "\n").Replace('\r', '\n');
+        var estilos = Assert.Single(Regex.Matches(html, "<style>(.*?)</style>", RegexOptions.Singleline).Cast<Match>());
+        var hash = Convert.ToBase64String(SHA256.HashData(Encoding.UTF8.GetBytes(estilos.Groups[1].Value)));
+        var politica = Assert.Single(respuesta.Headers.GetValues("Content-Security-Policy"));
+        Assert.Contains($"style-src 'self' 'sha256-{hash}';", politica);
+        Assert.Contains("script-src 'self';", politica);
+        Assert.Contains("frame-ancestors 'none'", politica);
+        Assert.DoesNotContain("'unsafe-inline'", politica);
+        using var portada = await cliente.GetAsync("/");
+        var politicaPortada = Assert.Single(portada.Headers.GetValues("Content-Security-Policy"));
+        Assert.Contains("style-src 'self';", politicaPortada);
+        Assert.DoesNotContain("'sha256-", politicaPortada);
+        Assert.Contains("/presentacion.html", await portada.Content.ReadAsStringAsync());
     }
 
     [Fact]
