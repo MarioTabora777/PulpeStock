@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es-HN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conocé PulpeStock: productos, conteos físicos y reposición para una pulpería familiar. Incluye arquitectura y manual de uso.">
+  <meta name="verification" content="LEARN-CAP-33FEE1B7">
+  <meta property="og:title" content="PulpeStock · Revisá antes de comprar">
+  <meta property="og:description" content="Inventario que acompaña el ritmo de una pulpería. Presentación del producto y manual de uso.">
+  <meta property="og:type" content="website">
+  <title>PulpeStock · Presentación del producto</title>
+  <style>
+    :root{color-scheme:light;--verde:#235038;--oscuro:#173926;--tinta:#191e18;--suave:#4f5e52;--borde:#d5dfd5;--fondo:#f3f6f2;--menta:#e1efdf;--ambar:#f4cf78;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.65;color:var(--tinta);background:var(--fondo)}
+    *{box-sizing:border-box}body{margin:0}a{color:var(--verde);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}a:focus-visible,summary:focus-visible{outline:3px solid #936017;outline-offset:5px}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(2.8rem,7vw,5.5rem);max-width:12ch;margin-bottom:1.5rem}h2{font-size:clamp(1.9rem,4vw,3rem);max-width:22ch;margin-bottom:1.4rem}h3{font-size:1.25rem;letter-spacing:-.015em}p{margin-bottom:1rem}strong{font-weight:700}code{font-size:.95em;overflow-wrap:anywhere}
+    .contenedor{width:min(1120px,calc(100% - 3rem));margin-inline:auto}.salto{position:absolute;top:-5rem;left:1rem;background:white;padding:1rem;z-index:5}.salto:focus{top:1rem}.cabecera{border-bottom:1px solid var(--borde);background:white}.barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.1rem}.marca{font-weight:800;font-size:1.35rem;text-decoration:none;letter-spacing:-.04em}.marca span{color:var(--suave);font-size:.85rem;font-weight:500;letter-spacing:0;margin-left:.8rem}nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}nav a{font-size:.95rem;text-decoration:none}
+    .hero{background:var(--oscuro);color:white;padding-block:clamp(3rem,7vw,6rem)}.hero .rejilla{align-items:center;gap:3rem}.hero .etiqueta{color:var(--ambar)}.hero .entrada{color:#dce7dc;max-width:43ch}.entrada{font-size:1.15rem;line-height:1.65}.etiqueta{text-transform:uppercase;font-weight:700;font-size:.8rem;letter-spacing:.14em;margin-bottom:1.2rem}.acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}.boton{display:inline-block;padding:.8rem 1.1rem;border-radius:.45rem;background:var(--ambar);color:var(--oscuro);text-decoration:none;font-weight:700}.boton.secundario{border:1px solid #83a18b;background:transparent;color:white}.hero a:focus-visible{outline-color:white}.nota-hero{font-size:.9rem;color:#dce7dc;margin-top:1.5rem}
+    .rejilla{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem}.rejilla>*{min-width:0}.bloque{padding-block:clamp(3rem,6vw,5rem);scroll-margin-top:1rem}.bloque+.bloque{border-top:1px solid var(--borde)}.texto{max-width:68ch}.texto p:last-child{margin-bottom:0}.suave{color:var(--suave)}.cita{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.4;border-left:5px solid var(--verde);padding-left:1.4rem;margin:1.5rem 0}.tarjeta{border:1px solid var(--borde);border-radius:.8rem;padding:1.6rem;background:white}.tarjetas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-block:2rem}.tarjetas p{margin:0;color:var(--suave)}.franja{background:var(--menta);border-radius:.6rem;padding:1.25rem 1.5rem;margin-top:2rem}.franja p{margin:0}
+    figure{margin:0}svg{width:100%;height:auto;display:block}svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;fill:var(--tinta)}svg .rotulo{font-size:14px;fill:var(--suave)}svg .titulo{font-size:19px;font-weight:700}svg .numero{font-size:38px;font-weight:800;fill:var(--verde)}svg .claro{fill:white}figcaption{color:var(--suave);font-size:.9rem;margin-top:.8rem}.hero figcaption{color:#dce7dc}.visual{padding:1.2rem;background:white;border:1px solid var(--borde);border-radius:.8rem}.ejemplo{font-size:.85rem;text-transform:uppercase;font-weight:700;letter-spacing:.06em;color:var(--suave);margin-bottom:.7rem}
+    .pasos{list-style:none;counter-reset:paso;padding:0;margin:2rem 0}.pasos li{counter-increment:paso;display:grid;grid-template-columns:3rem 1fr;gap:1.1rem;padding-block:1.5rem;border-top:1px solid var(--borde)}.pasos li:before{content:counter(paso,decimal-leading-zero);font-size:1rem;font-weight:800;color:var(--verde);padding-top:.1rem}.pasos h3{margin-bottom:.7rem}.pasos p{margin-bottom:0}.tecnologias{margin:0}.tecnologias div{border-top:1px solid var(--borde);padding-block:1rem}.tecnologias dt{font-weight:700}.tecnologias dd{margin:0;color:var(--suave)}.autor{background:white;border-top:1px solid var(--borde)}.autor .bloque{border:0}.pie{padding-block:1.5rem;border-top:1px solid var(--borde);font-size:.9rem;color:var(--suave)}.pie .barra{padding:0}.pie code{font-size:.85rem}details{margin-top:1.4rem;border-top:1px solid var(--borde);padding-top:1rem}summary{cursor:pointer;font-weight:700}details p{margin-top:1rem}.enlaces{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;margin-top:1.5rem}
+    @media(max-width:760px){.rejilla,.tarjetas{grid-template-columns:minmax(0,1fr)}.hero .rejilla{gap:2rem}.contenedor{width:calc(100% - 2rem)}.marca span{display:block;margin-left:0}.barra{align-items:flex-start}nav{gap:.4rem 1rem}h1{max-width:14ch}.bloque{padding-block:2.8rem}.visual{padding:.7rem}.pasos li{grid-template-columns:2rem 1fr;gap:.7rem}}
+    @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+    @media print{.cabecera,.acciones,.salto{display:none}.hero{background:white;color:var(--tinta);padding-block:1.5rem}.hero .etiqueta,.hero .entrada,.hero .nota-hero,.hero figcaption{color:var(--suave)}.bloque{padding-block:1.5rem}h1{font-size:2.8rem}h2{font-size:1.8rem}.tarjeta,figure{break-inside:avoid}a{color:var(--tinta)}}
+  </style>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor barra">
+    <a class="marca" href="#contenido">PulpeStock <span>Inventario para la pulpería</span></a>
+    <nav aria-label="Secciones de la presentación">
+      <a href="#problema">El problema</a><a href="#funcionalidades">Funciones</a><a href="#arquitectura">Arquitectura</a><a href="#manual">Manual de uso</a><a href="#autor">Autor</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+  <div class="hero">
+    <div class="contenedor rejilla">
+      <div>
+        <p class="etiqueta">Conteos físicos · Mínimos · Reposición</p>
+        <h1>Revisá antes de comprar.</h1>
+        <p class="entrada">El ritmo de una pulpería deja poco tiempo para registrar cada venta. PulpeStock ayuda a guardar lo que se contó y a decidir qué revisar antes del siguiente pedido.</p>
+        <div class="acciones"><a class="boton" href="https://pulpestock-demo.onrender.com/">Abrir PulpeStock</a><a class="boton secundario" href="#manual">Ver cómo usarlo</a></div>
+        <p class="nota-hero">Proyecto de Ingeniería de Software II · Mario Tabora</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 470 380" role="img" aria-labelledby="conteo-titulo conteo-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="conteo-titulo">Ejemplo de conteo de bolsas de azúcar</title>
+          <desc id="conteo-desc">Tres bolsas sueltas, un paquete de doce y uno de seis suman veintiuna bolsas. Es un ejemplo ilustrativo, no un registro del negocio.</desc>
+          <rect x="1" y="1" width="468" height="378" rx="20" fill="#f3f6f2"/>
+          <text x="30" y="43" class="rotulo">EJEMPLO DE CONTEO</text>
+          <text x="30" y="78" class="titulo">Azúcar · Bolsa de una libra</text>
+          <rect x="30" y="103" width="410" height="60" rx="8" fill="white" stroke="#d5dfd5"/>
+          <text x="48" y="140">Unidades sueltas</text><text x="394" y="142" class="titulo">3</text>
+          <rect x="30" y="177" width="197" height="85" rx="8" fill="#e1efdf"/>
+          <rect x="243" y="177" width="197" height="85" rx="8" fill="#e1efdf"/>
+          <text x="47" y="208" class="rotulo">1 paquete de 12</text><text x="47" y="242" class="titulo">12 bolsas</text>
+          <text x="260" y="208" class="rotulo">1 paquete de 6</text><text x="260" y="242" class="titulo">6 bolsas</text>
+          <path d="M30 283H440" stroke="#d5dfd5"/>
+          <text x="30" y="322" class="rotulo">TOTAL CONTADO</text><text x="30" y="351" class="rotulo">3 + (1 × 12) + (1 × 6)</text>
+          <text x="326" y="341" class="numero">21</text><text x="382" y="341">bolsas</text>
+        </svg>
+        <figcaption>El tamaño del paquete lo indica quien cuenta. Cada presentación se registra por separado.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="contenedor">
+    <section class="bloque rejilla" id="problema" aria-labelledby="problema-titulo">
+      <div><p class="etiqueta">Problema</p><h2 id="problema-titulo">La memoria también lleva el inventario.</h2><p class="cita">“Cuando queda poco, ya se compra”.</p></div>
+      <div class="texto">
+        <p>En la pulpería familiar que dio origen al proyecto, la revisión de existencias se hace de forma manual. Cuando llega mercadería no queda un registro sistemático de lo recibido, y después de varias ventas resulta difícil saber cuánto quedó sin volver a contar.</p>
+        <p>La propietaria conoce los productos que se mueven más y suele reconocer cuándo hace falta pedir. Por ejemplo, tres bolsas de azúcar de una libra pueden ser pocas para el ritmo del negocio. Ese criterio existe, pero no queda escrito ni acompañado de una fecha de revisión.</p>
+        <p>Registrar cada venta agregaría pasos mientras se atiende a un cliente tras otro. El problema que aborda PulpeStock es conservar los conteos y facilitar la reposición con una rutina que pueda hacerse al cierre o cuando haya tiempo disponible.</p>
+      </div>
+    </section>
+
+    <section class="bloque" id="solucion" aria-labelledby="solucion-titulo">
+      <p class="etiqueta">Solución</p><h2 id="solucion-titulo">Contar cuando se puede. Consultar cuando se necesita.</h2>
+      <div class="rejilla">
+        <div class="texto"><p>PulpeStock permite registrar productos, guardar observaciones de existencias y establecer un mínimo por presentación. La encargada puede ingresar un total directo o desglosar unidades sueltas y paquetes cerrados. El sistema conserva el total calculado y la fecha del conteo.</p><p>Al consultar la reposición se comparan las últimas cantidades observadas con los mínimos configurados. Así se prepara una lista de productos que merecen revisión antes de comprar y se distingue un producto agotado de otro que todavía no se ha contado.</p></div>
+        <figure class="visual">
+          <svg viewBox="0 0 480 265" role="img" aria-labelledby="flujo-titulo flujo-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="flujo-titulo">Rutina de revisión y reposición</title><desc id="flujo-desc">Revisar físicamente el producto, guardar la cantidad con su fecha y consultar el mínimo antes de preparar la compra.</desc>
+            <rect x="15" y="15" width="450" height="63" rx="9" fill="#e1efdf"/><text x="35" y="42" class="titulo">Revisar</text><text x="35" y="65" class="rotulo">Contar bolsas, unidades y paquetes</text>
+            <path d="M240 78V100" stroke="#235038" stroke-width="3"/>
+            <rect x="15" y="100" width="450" height="63" rx="9" fill="#f3f6f2" stroke="#d5dfd5"/><text x="35" y="127" class="titulo">Guardar</text><text x="35" y="150" class="rotulo">Conservar cantidad, desglose y fecha</text>
+            <path d="M240 163V185" stroke="#235038" stroke-width="3"/>
+            <rect x="15" y="185" width="450" height="63" rx="9" fill="#173926"/><text x="35" y="212" class="titulo claro">Preparar la reposición</text><text x="35" y="235" class="claro">Comparar el último conteo con el mínimo</text>
+          </svg>
+          <figcaption>La decisión de compra sigue en manos de la encargada.</figcaption>
+        </figure>
+      </div>
+      <div class="franja"><p><strong>La fecha importa:</strong> el último conteo describe lo observado en ese momento. Las ventas posteriores no descuentan unidades automáticamente; conviene revisar de nuevo los productos de mayor movimiento antes de hacer el pedido.</p></div>
+    </section>
+
+    <section class="bloque" id="funcionalidades" aria-labelledby="funcionalidades-titulo">
+      <p class="etiqueta">Funcionalidades</p><h2 id="funcionalidades-titulo">Del estante a una lista de compra más clara.</h2>
+      <div class="tarjetas">
+        <article class="tarjeta"><h3>Catálogo flexible</h3><p>Nombre, marca, presentación y código de barras opcional. Una bolsa de arroz de una libra y otra presentación se registran como productos distintos, sin crear entidades especiales para cada alimento.</p></article>
+        <article class="tarjeta"><h3>Conteo e historial</h3><p>Registro directo o por paquetes de diferentes tamaños. Cada conteo queda disponible en el historial: ingresar cero expresa que el producto estaba agotado en la revisión.</p></article>
+        <article class="tarjeta"><h3>Mínimos por producto</h3><p>La encargada define cuándo considera que queda poco. El aviso incluye cantidades iguales o menores al mínimo y separa los productos pendientes de un primer conteo.</p></article>
+      </div>
+      <div class="rejilla">
+        <div><h3>Reportes que se pueden llevar</h3><p>Las consultas de inventario, historial y reposición permiten filtrar por producto. El historial también acepta un rango de fechas. Los resultados se descargan en CSV para revisarlos en una hoja de cálculo, conservando tildes y encabezados.</p></div>
+        <div><h3>Datos que conservan su historia</h3><p>Es posible corregir la información de un producto, desactivarlo y reactivarlo después. La desactivación conserva los conteos y permite consultar el pasado sin mantener ese producto entre los activos que se revisan para reponer.</p></div>
+      </div>
+    </section>
+
+    <section class="bloque" id="arquitectura" aria-labelledby="arquitectura-titulo">
+      <p class="etiqueta">Arquitectura</p><h2 id="arquitectura-titulo">Una aplicación pequeña, con responsabilidades claras.</h2>
+      <div class="rejilla">
+        <div class="texto"><p>El navegador presenta los formularios y reportes de una aplicación ASP.NET Core MVC. Los controladores reciben las solicitudes; las reglas de inventario calculan las cantidades y las consultas preparan los datos de las vistas. Entity Framework Core guarda los cambios en SQLite.</p><p>Productos, conteos y paquetes contados se relacionan mediante identificadores. Esta separación permite conservar varias observaciones del mismo producto sin repetir toda su ficha. El total del conteo se calcula en el servidor a partir de los datos ingresados.</p><p>ASP.NET Core Identity gestiona el inicio de sesión. Los módulos de inventario requieren el rol <strong>Encargada</strong>. La portada y esta presentación son públicas; las fichas, conteos y reportes requieren autenticación.</p></div>
+        <figure class="visual">
+          <svg viewBox="0 0 480 340" role="img" aria-labelledby="arquitectura-visual-titulo arquitectura-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="arquitectura-visual-titulo">Componentes de PulpeStock</title><desc id="arquitectura-desc">La encargada utiliza el navegador, que se comunica con ASP.NET Core MVC. Identity controla el acceso y Entity Framework Core persiste productos, conteos y paquetes en SQLite.</desc>
+            <rect x="95" y="12" width="290" height="52" rx="8" fill="#e1efdf"/><text x="119" y="44" class="titulo">Encargada · Navegador</text>
+            <path d="M240 64V93" stroke="#235038" stroke-width="3"/>
+            <rect x="35" y="93" width="410" height="108" rx="10" fill="#173926"/><text x="58" y="127" class="titulo claro">ASP.NET Core MVC</text><text x="58" y="156" class="claro">Productos · Conteos · Reportes</text><text x="58" y="181" class="claro">Identity · Rol Encargada</text>
+            <path d="M240 201V230" stroke="#235038" stroke-width="3"/>
+            <rect x="65" y="230" width="350" height="94" rx="10" fill="#f3f6f2" stroke="#d5dfd5"/><text x="90" y="264" class="titulo">Entity Framework Core · SQLite</text><text x="90" y="293" class="rotulo">Productos, conteos y paquetes</text><text x="90" y="313" class="rotulo">Relaciones, índices y migraciones</text>
+          </svg>
+          <figcaption>Vista simplificada. El repositorio incluye los diagramas C4 y las decisiones de arquitectura.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="bloque rejilla" id="tecnologias" aria-labelledby="tecnologias-titulo">
+      <div><p class="etiqueta">Tecnologías</p><h2 id="tecnologias-titulo">Herramientas acordes al alcance del negocio.</h2><p>La persistencia en SQLite simplifica una instalación pequeña. Las migraciones mantienen la estructura de la base conforme evoluciona el producto. Para una instalación real hacen falta respaldos y almacenamiento persistente.</p><p>El repositorio mantiene pruebas unitarias y de integración, compilación en GitHub Actions y configuración de análisis con SonarQube Cloud. Los cambios se proponen mediante ramas y pull requests.</p></div>
+      <dl class="tecnologias">
+        <div><dt>C# y ASP.NET Core MVC · .NET 10</dt><dd>Formularios, validación del servidor, controladores y vistas Razor.</dd></div>
+        <div><dt>Entity Framework Core y SQLite</dt><dd>Persistencia relacional, consultas y evolución del esquema.</dd></div>
+        <div><dt>ASP.NET Core Identity</dt><dd>Contraseñas protegidas, sesión y autorización por rol.</dd></div>
+        <div><dt>HTML, CSS y JavaScript</dt><dd>Interfaz adaptable y cálculo orientativo del conteo en el formulario.</dd></div>
+        <div><dt>Docker y Render</dt><dd>Publicación de la demostración mediante HTTPS.</dd></div>
+      </dl>
+    </section>
+
+    <section class="bloque" id="manual" aria-labelledby="manual-titulo">
+      <p class="etiqueta">Manual de uso paso a paso</p><h2 id="manual-titulo">Una primera revisión, de principio a fin.</h2>
+      <p class="texto entrada">Este recorrido utiliza cantidades de ejemplo para explicar la operación. Podés hacerlo con un producto de demostración y comprobar el resultado en su historial.</p>
+      <ol class="pasos">
+        <li><div><h3>Entrá con la cuenta de encargada</h3><p>Abrí PulpeStock, elegí <strong>Iniciar sesión</strong> e ingresá el correo y la contraseña de la instalación. Desde el panel privado podés acceder a los productos, la reposición y los reportes. La cuenta inicial la configura quien administra el despliegue.</p></div></li>
+        <li><div><h3>Registrá la presentación que vas a contar</h3><p>En <strong>Productos</strong>, creá un producto con nombre, marca y presentación; por ejemplo, azúcar en bolsa de una libra. El código de barras es opcional. Si usás uno, debe ser único. Guardá y abrí la ficha del producto.</p></div></li>
+        <li><div><h3>Guardá un conteo físico</h3><p>Elegí la acción para registrar un conteo. Ingresá tres unidades sueltas, un paquete de doce y uno de seis. El total será <strong>21 bolsas</strong>. También podés ingresar directamente el total observado. Guardá y comprobá la cantidad y su fecha en el historial.</p></div></li>
+        <li><div><h3>Configurá cuándo hace falta reponer</h3><p>Desde la ficha, abrí <strong>Configurar mínimo</strong> e ingresá tres unidades. Para dejar de usar el aviso, vaciá ese campo. Más adelante, cuando una revisión física encuentre tres bolsas o menos, guardá ese nuevo conteo y consultá <strong>Reposición</strong>.</p></div></li>
+        <li><div><h3>Consultá el resultado antes de comprar</h3><p>Revisá el último conteo, el mínimo y la fecha. Un conteo de cero indica agotamiento; <strong>Sin conteo</strong> indica que todavía falta una primera revisión. Confirmá físicamente los productos cuya observación sea antigua antes de preparar el pedido.</p></div></li>
+        <li><div><h3>Llevá el reporte o corregí el catálogo</h3><p>En <strong>Reportes</strong>, seleccioná el producto o el rango de fechas del historial y pulsá <strong>Consultar</strong>. Usá <strong>Descargar CSV</strong> para llevar los resultados. Para corregir una ficha, abrí <strong>Editar producto</strong>; para retirarla del uso diario conservando su historia, elegí <strong>Desactivar producto</strong>.</p></div></li>
+      </ol>
+      <details><summary>¿Qué puedo hacer si no tengo internet?</summary><p>La PWA guarda recursos públicos y ofrece una página de aviso sin conexión después de una primera visita en línea. Iniciar sesión, consultar el inventario y guardar conteos requieren conexión con el servidor. La captura y sincronización de conteos sin internet están pendientes de implementación.</p></details>
+      <details><summary>¿Los datos de la demostración se conservan siempre?</summary><p>La demostración utiliza el almacenamiento temporal de una instancia gratuita de Render. Sus datos pueden perderse cuando se recrea el servicio. Para usar PulpeStock como inventario del negocio se necesita una instalación con persistencia y respaldos.</p></details>
+    </section>
+
+    <section class="bloque rejilla" id="cliente" aria-labelledby="cliente-titulo">
+      <div><p class="etiqueta">Cliente</p><h2 id="cliente-titulo">Diseñado desde la rutina de una pulpería familiar.</h2></div>
+      <div class="texto"><p>La usuaria principal es la propietaria encargada del inventario y las compras. El levantamiento inicial identificó revisiones manuales, conocimiento práctico de la rotación y poco margen para agregar registros durante la atención al público.</p><p>Por eso el producto se concentra en conteos periódicos y mínimos definidos por ella. El valor está en poder consultar una observación anterior con su fecha, mantener un historial y preparar la reposición con una referencia compartida, en lugar de depender solamente de la memoria.</p><p>El alcance actual comprende productos, conteos, mínimos y reportes. La recepción de pedidos, el descuento de existencias por venta y la generación automática de compras corresponden a posibles ampliaciones del sistema.</p></div>
+    </section>
+  </div>
+  <div class="autor">
+    <section class="contenedor bloque rejilla" id="autor" aria-labelledby="autor-titulo">
+      <div><p class="etiqueta">Autor</p><h2 id="autor-titulo">Mario Tabora</h2><p class="entrada">PulpeStock · Ingeniería de Software II</p></div>
+      <div><p>Este proyecto reúne el levantamiento del problema, el desarrollo por módulos y la documentación de decisiones técnicas. El código fuente permite revisar la implementación, las pruebas y la evolución mediante pull requests.</p><p>La demostración presenta el sistema en funcionamiento. La instalación local, la arquitectura y las instrucciones de contribución se encuentran en el repositorio.</p><div class="enlaces"><a href="https://pulpestock-demo.onrender.com/">Visitar la aplicación</a><a href="https://github.com/MarioTabora777/PulpeStock">Consultar el repositorio</a></div></div>
+    </section>
+  </div>
+</main>
+<footer class="pie"><div class="contenedor barra"><span>PulpeStock · Presentación del producto y manual de uso</span><code>LEARN-CAP-33FEE1B7</code></div></footer>
+</body>
+</html>

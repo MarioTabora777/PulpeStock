@@ -98,6 +98,12 @@ La [guía de publicación](docs/publicacion.md) explica el despliegue Docker en 
 
 La aplicación incluye login con bloqueo de intentos, autorización del inventario, healthcheck JSON, encabezados de seguridad, metadatos públicos y una PWA con caché limitada a recursos públicos. La captura y sincronización de conteos sin conexión todavía no están implementadas.
 
+## Presentación del producto
+
+La [presentación HTML](src/PulpeStock.Web/wwwroot/presentacion.html) reúne el problema, la solución, las funcionalidades, la arquitectura, las tecnologías, el manual de uso, el cliente y el autor. Incluye tres diagramas SVG y todos sus estilos en un único archivo, sin dependencias externas. Puede abrirse directamente desde el disco o consultarse en `/presentacion.html` al iniciar la aplicación. La portada enlaza a ella desde **Conocer PulpeStock**.
+
+Tras integrar y desplegar este cambio, la URL pública será `https://pulpestock-demo.onrender.com/presentacion.html`. La política de seguridad autoriza su bloque CSS mediante un hash limitado a esa ruta. Si se modifica el contenido del bloque `<style>`, hay que actualizar el hash en `CabecerasSeguridad.cs`; la prueba de publicación comprueba que ambos coincidan.
+
 ## Modelo de datos exportado
 
 El [esquema JSON](docs/db-export.json) contiene las tablas, filas, columnas, llaves e índices de una base local de demostración del proyecto. La [documentación de la exportación](docs/modelo-datos.md) explica el origen, el alcance y cómo regenerarlo desde un archivo SQLite o descargarlo desde el panel privado. Las políticas RLS se informan vacías porque SQLite no las implementa; el control de acceso por rol se aplica en los endpoints de la aplicación.
