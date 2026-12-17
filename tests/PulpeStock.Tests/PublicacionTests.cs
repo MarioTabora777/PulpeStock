@@ -78,6 +78,22 @@ public sealed class PublicacionTests
     }
 
     [Fact]
+    public async Task ElEnlaceProductosDelMenuAbreElCatalogo()
+    {
+        using var app = new AplicacionPublica();
+        using var cliente = app.CrearCliente();
+        using var login = await Entrar(cliente, app.ClaveInicial);
+        Assert.Equal(HttpStatusCode.Redirect, login.StatusCode);
+
+        var panel = await cliente.GetStringAsync("/admin");
+        var enlace = Regex.Match(panel, "<a href=\"([^\"]+)\">Productos</a>");
+        Assert.True(enlace.Success);
+        var destino = enlace.Groups[1].Value;
+        Assert.Equal("/Productos", destino);
+        Assert.Contains("Nuevo producto", await cliente.GetStringAsync(destino));
+    }
+
+    [Fact]
     public async Task NoAceptaUnaClaveIncorrectaNiLaDevuelveEnElHtml()
     {
         using var app = new AplicacionPublica();
